@@ -7,7 +7,7 @@
   },
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "prisma contract emit && next build",
     "start": "next start",
     "lint": "next lint",
     "test": "vitest run",
