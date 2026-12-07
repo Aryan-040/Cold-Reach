@@ -2,10 +2,8 @@
 
 **Proofr Tech Internship - Methodology Document**
 
-**Author**: Aryan Singh  
-**Date**: December 2024  
-**GitHub**: https://github.com/Aryan-040/Cold-Reach  
-**Live Demo**: [Hosted Link]
+**Author**: Aryan Singh   
+**GitHub**: https://github.com/Aryan-040/Cold-Reach 
 
 ---
 
@@ -535,4 +533,4 @@ The tool isn't perfect, but it demonstrates the ability to go from brief to ship
 
 ---
 
-**Questions?** Reach out at aryans.040@gmail.com
+**Questions?** Reach out at singharyan432002@gmail.com

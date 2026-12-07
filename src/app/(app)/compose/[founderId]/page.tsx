@@ -16,6 +16,7 @@ import {
   DuplicateWarning,
   type GeneratedEmail,
   type DuplicateWarningData,
+  type SendEmailResult,
 } from '@/components/email';
 import { useToast } from '@/components/ui/Toast';
 
@@ -128,7 +129,7 @@ function EmailComposerSection({ founderId, founderName, founderEmail }: EmailCom
   const autoSave = useDraftAutoSave({ founderId, subject, body }, outreachId, { enabled: hasGenerated && (subject.length > 0 || body.length > 0), onDraftCreated: (id) => setOutreachId(id) });
 
   const handleGenerated = useCallback((email: GeneratedEmail) => { setSubject(email.subject); setBody(email.body); setHasGenerated(true); }, []);
-  const handleSent = useCallback((result: { messageId: string; sentTo: string }) => { showSuccess('Email Sent!', `Successfully sent to ${result.sentTo}`); router.push('/dashboard'); }, [showSuccess, router]);
+  const handleSent = useCallback((result: SendEmailResult) => { showSuccess('Email Sent!', `Successfully sent to ${result.sentTo}`); router.push('/dashboard'); }, [showSuccess, router]);
   const handleDuplicateWarning = useCallback((warning: DuplicateWarningData) => { setDuplicateWarning(warning); }, []);
 
   return (
@@ -160,7 +161,7 @@ function ErrorState({ message, onBack }: { message: string; onBack: () => void }
 
 function NotFoundState() {
   const router = useRouter();
-  return (<div className="max-w-4xl mx-auto p-6"><div className="text-center py-16"><h2 className="text-xl font-semibold text-slate-900 mb-2">Founder Not Found</h2><p className="text-slate-600 mb-6">The founder you're looking for doesn't exist.</p><Button variant="primary" onClick={() => router.push('/founders')}>Browse Founders</Button></div></div>);
+  return (<div className="max-w-4xl mx-auto p-6"><div className="text-center py-16"><h2 className="text-xl font-semibold text-slate-900 mb-2">Founder Not Found</h2><p className="text-slate-600 mb-6">The founder you&apos;re looking for doesn&apos;t exist.</p><Button variant="primary" onClick={() => router.push('/founders')}>Browse Founders</Button></div></div>);
 }
 
 export default function ComposeFounderPage() {

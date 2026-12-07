@@ -24,6 +24,7 @@ export interface DuplicateWarning {
   daysRemaining: number;
   founderId: string;
   founderName: string;
+  previousOutreachId?: string;
 }
 
 /**

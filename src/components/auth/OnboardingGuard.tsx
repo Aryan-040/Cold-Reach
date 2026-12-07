@@ -43,9 +43,9 @@ function isProfileComplete(profile: {
   experience?: Array<{ id: string }>;
   skills?: Array<{ id: string }>;
 }): boolean {
-  const hasEducation = profile.education && profile.education.length > 0;
-  const hasExperience = profile.experience && profile.experience.length > 0;
-  const hasSkills = profile.skills && profile.skills.length > 0;
+  const hasEducation = !!(profile.education && profile.education.length > 0);
+  const hasExperience = !!(profile.experience && profile.experience.length > 0);
+  const hasSkills = !!(profile.skills && profile.skills.length > 0);
 
   // Profile is complete if user has education AND (experience OR skills)
   return hasEducation && (hasExperience || hasSkills);
