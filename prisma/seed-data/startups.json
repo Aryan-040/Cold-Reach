@@ -1,0 +1,1770 @@
+{
+  "startups": [
+    {
+      "name": "Zerodha",
+      "domain": "Stock Broking & Trading",
+      "industry": "Fintech",
+      "stage": "profitable",
+      "location": "Bangalore",
+      "foundedYear": 2010,
+      "website": "https://zerodha.com",
+      "description": "India's largest retail stock broker offering discount brokerage services",
+      "founders": [
+        {
+          "name": "Nithin Kamath",
+          "role": "CEO & Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/nithin-kamath",
+          "bio": "Co-founder and CEO of Zerodha, India's largest retail stock broker. Pioneer of discount broking in India.",
+          "education": "[{\"institution\": \"Bishop Cotton Boys' School\", \"degree\": \"High School\", \"year\": 1998}]",
+          "experience": "[{\"company\": \"Way2Wealth\", \"role\": \"Sub-broker\", \"duration\": \"2001-2005\"}, {\"company\": \"Reliance Money\", \"role\": \"Franchise Partner\", \"duration\": \"2005-2010\"}]",
+          "skills": "[\"Trading\", \"Financial Markets\", \"Entrepreneurship\", \"Product Strategy\", \"Fintech\"]"
+        },
+        {
+          "name": "Nikhil Kamath",
+          "role": "Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/nikhil-kamath",
+          "bio": "Co-founder of Zerodha and True Beacon. Known for his expertise in trading and investments.",
+          "education": "[{\"institution\": \"Bishop Cotton Boys' School\", \"degree\": \"High School\", \"year\": 2000}]",
+          "experience": "[{\"company\": \"Way2Wealth\", \"role\": \"Call Center Executive\", \"duration\": \"2001-2004\"}, {\"company\": \"Independent Trader\", \"role\": \"Trader\", \"duration\": \"2004-2010\"}]",
+          "skills": "[\"Trading\", \"Investment Management\", \"Chess\", \"Asset Management\", \"Finance\"]"
+        }
+      ]
+    },
+    {
+      "name": "Razorpay",
+      "domain": "Payment Gateway",
+      "industry": "Fintech",
+      "stage": "series-f",
+      "location": "Bangalore",
+      "foundedYear": 2014,
+      "website": "https://razorpay.com",
+      "description": "Full-stack payments and banking platform for businesses in India",
+      "founders": [
+        {
+          "name": "Harshil Mathur",
+          "role": "CEO & Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/harshilmathur",
+          "bio": "Co-founder and CEO of Razorpay. Building India's leading payments infrastructure.",
+          "education": "[{\"institution\": \"IIT Roorkee\", \"degree\": \"B.Tech in Electrical Engineering\", \"year\": 2013}]",
+          "experience": "[{\"company\": \"SDSLabs\", \"role\": \"Member\", \"duration\": \"2010-2013\"}, {\"company\": \"Olacabs\", \"role\": \"Software Developer\", \"duration\": \"2013-2014\"}]",
+          "skills": "[\"Payments\", \"Fintech\", \"Product Management\", \"Engineering\", \"Startup Strategy\"]"
+        },
+        {
+          "name": "Shashank Kumar",
+          "role": "CTO & Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/shashank-kumar",
+          "bio": "Co-founder and CTO of Razorpay. Leads technology and engineering teams.",
+          "education": "[{\"institution\": \"IIT Roorkee\", \"degree\": \"B.Tech in Electrical Engineering\", \"year\": 2013}]",
+          "experience": "[{\"company\": \"SDSLabs\", \"role\": \"Member\", \"duration\": \"2010-2013\"}, {\"company\": \"Microsoft\", \"role\": \"SDE Intern\", \"duration\": \"2012\"}]",
+          "skills": "[\"Software Engineering\", \"System Architecture\", \"Payments Infrastructure\", \"Team Leadership\", \"Backend Development\"]"
+        }
+      ]
+    },
+    {
+      "name": "CRED",
+      "domain": "Credit Card Payments",
+      "industry": "Fintech",
+      "stage": "series-e",
+      "location": "Bangalore",
+      "foundedYear": 2018,
+      "website": "https://cred.club",
+      "description": "Members-only credit card bill payment platform with rewards",
+      "founders": [
+        {
+          "name": "Kunal Shah",
+          "role": "Founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/kunalshah1",
+          "bio": "Founder of CRED and previously FreeCharge. Serial entrepreneur with deep expertise in consumer fintech.",
+          "education": "[{\"institution\": \"Narsee Monjee College of Commerce and Economics\", \"degree\": \"B.Com\", \"year\": 2000}, {\"institution\": \"Wilson College Mumbai\", \"degree\": \"Philosophy\", \"year\": 2002}]",
+          "experience": "[{\"company\": \"FreeCharge\", \"role\": \"Founder & CEO\", \"duration\": \"2010-2017\"}, {\"company\": \"Snapdeal\", \"role\": \"Advisor\", \"duration\": \"2017-2018\"}]",
+          "skills": "[\"Consumer Products\", \"Fintech\", \"Startup Strategy\", \"Product Design\", \"Growth Marketing\"]"
+        }
+      ]
+    },
+    {
+      "name": "Swiggy",
+      "domain": "Food Delivery",
+      "industry": "FoodTech",
+      "stage": "series-k",
+      "location": "Bangalore",
+      "foundedYear": 2014,
+      "website": "https://swiggy.com",
+      "description": "India's leading food ordering and delivery platform with quick commerce",
+      "founders": [
+        {
+          "name": "Sriharsha Majety",
+          "role": "CEO & Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/sriharsha-majety",
+          "bio": "Co-founder and CEO of Swiggy. Scaling hyperlocal commerce in India.",
+          "education": "[{\"institution\": \"BITS Pilani\", \"degree\": \"B.E. Electronics\", \"year\": 2007}, {\"institution\": \"IIM Calcutta\", \"degree\": \"MBA\", \"year\": 2011}]",
+          "experience": "[{\"company\": \"Nomura\", \"role\": \"Analyst\", \"duration\": \"2011-2012\"}, {\"company\": \"Bundl Technologies\", \"role\": \"Co-founder\", \"duration\": \"2013-2014\"}]",
+          "skills": "[\"Operations\", \"Strategy\", \"Consumer Tech\", \"Logistics\", \"Growth\"]"
+        },
+        {
+          "name": "Nandan Reddy",
+          "role": "Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/nandan-reddy",
+          "bio": "Co-founder of Swiggy. Focused on building consumer experiences.",
+          "education": "[{\"institution\": \"BITS Pilani\", \"degree\": \"B.E.\", \"year\": 2007}, {\"institution\": \"IIM Calcutta\", \"degree\": \"MBA\", \"year\": 2011}]",
+          "experience": "[{\"company\": \"Nomura\", \"role\": \"Analyst\", \"duration\": \"2011-2012\"}, {\"company\": \"Bundl Technologies\", \"role\": \"Co-founder\", \"duration\": \"2013-2014\"}]",
+          "skills": "[\"Product Management\", \"Consumer Tech\", \"Growth Strategy\", \"Operations\"]"
+        }
+      ]
+    },
+    {
+      "name": "Zomato",
+      "domain": "Food Delivery & Restaurant Discovery",
+      "industry": "FoodTech",
+      "stage": "public",
+      "location": "Gurugram",
+      "foundedYear": 2008,
+      "website": "https://zomato.com",
+      "description": "India's largest food discovery and delivery platform, publicly listed company",
+      "founders": [
+        {
+          "name": "Deepinder Goyal",
+          "role": "Founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/deepindergoyal",
+          "bio": "Founder and CEO of Zomato. Built India's first restaurant discovery platform into a global food tech company.",
+          "education": "[{\"institution\": \"IIT Delhi\", \"degree\": \"B.Tech & M.Tech in Mathematics and Computing\", \"year\": 2005}]",
+          "experience": "[{\"company\": \"Bain & Company\", \"role\": \"Management Consultant\", \"duration\": \"2005-2008\"}]",
+          "skills": "[\"Product Strategy\", \"Food Tech\", \"Consumer Products\", \"Growth\", \"Public Markets\"]"
+        },
+        {
+          "name": "Pankaj Chaddah",
+          "role": "Co-founder (Former)",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/pankajchaddah",
+          "bio": "Co-founder of Zomato. Currently founder of Mindhouse.",
+          "education": "[{\"institution\": \"IIT Delhi\", \"degree\": \"B.Tech & M.Tech in Mathematics and Computing\", \"year\": 2006}]",
+          "experience": "[{\"company\": \"Bain & Company\", \"role\": \"Management Consultant\", \"duration\": \"2006-2008\"}, {\"company\": \"Zomato\", \"role\": \"Co-founder & COO\", \"duration\": \"2008-2018\"}]",
+          "skills": "[\"Operations\", \"Strategy\", \"Product Development\", \"Scaling Startups\"]"
+        }
+      ]
+    },
+    {
+      "name": "Byju's",
+      "domain": "EdTech Platform",
+      "industry": "EdTech",
+      "stage": "late-stage",
+      "location": "Bangalore",
+      "foundedYear": 2011,
+      "website": "https://byjus.com",
+      "description": "India's largest ed-tech company offering personalized learning programs",
+      "founders": [
+        {
+          "name": "Byju Raveendran",
+          "role": "Founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/byju-raveendran",
+          "bio": "Founder and CEO of Byju's. Former CAT topper turned edupreneur.",
+          "education": "[{\"institution\": \"Government Engineering College Kannur\", \"degree\": \"B.Tech in Mechanical Engineering\", \"year\": 2001}]",
+          "experience": "[{\"company\": \"Think & Learn\", \"role\": \"Founder\", \"duration\": \"2011-present\"}]",
+          "skills": "[\"Education\", \"Teaching\", \"EdTech\", \"Product Strategy\", \"Content Development\"]"
+        }
+      ]
+    },
+    {
+      "name": "Unacademy",
+      "domain": "Online Learning",
+      "industry": "EdTech",
+      "stage": "series-h",
+      "location": "Bangalore",
+      "foundedYear": 2015,
+      "website": "https://unacademy.com",
+      "description": "India's largest online learning platform for competitive exam preparation",
+      "founders": [
+        {
+          "name": "Gaurav Munjal",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/gauravmunjal",
+          "bio": "Co-founder and CEO of Unacademy. Building India's largest learning platform.",
+          "education": "[{\"institution\": \"Delhi College of Engineering\", \"degree\": \"B.Tech\", \"year\": 2012}]",
+          "experience": "[{\"company\": \"Flatchat\", \"role\": \"Founder\", \"duration\": \"2012-2014\"}, {\"company\": \"YouTube\", \"role\": \"Educator\", \"duration\": \"2010-2015\"}]",
+          "skills": "[\"EdTech\", \"Product Management\", \"Content Strategy\", \"Growth Marketing\", \"Platform Building\"]"
+        },
+        {
+          "name": "Roman Saini",
+          "role": "Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/romansaini",
+          "bio": "Co-founder of Unacademy. Former AIIMS doctor and IAS officer turned edupreneur.",
+          "education": "[{\"institution\": \"AIIMS Delhi\", \"degree\": \"MBBS\", \"year\": 2014}]",
+          "experience": "[{\"company\": \"AIIMS\", \"role\": \"Doctor\", \"duration\": \"2014-2015\"}, {\"company\": \"IAS\", \"role\": \"Civil Servant\", \"duration\": \"2015-2016\"}]",
+          "skills": "[\"Education\", \"Content Creation\", \"Civil Services\", \"Medical Education\", \"Public Speaking\"]"
+        },
+        {
+          "name": "Hemesh Singh",
+          "role": "Co-founder & CTO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/hemeshsingh",
+          "bio": "Co-founder and CTO of Unacademy. Leading technology and product development.",
+          "education": "[{\"institution\": \"Delhi College of Engineering\", \"degree\": \"B.Tech\", \"year\": 2012}]",
+          "experience": "[{\"company\": \"Directi\", \"role\": \"Software Engineer\", \"duration\": \"2012-2014\"}]",
+          "skills": "[\"Software Engineering\", \"System Design\", \"EdTech Platforms\", \"Mobile Development\", \"Backend Architecture\"]"
+        }
+      ]
+    },
+    {
+      "name": "PhonePe",
+      "domain": "Digital Payments",
+      "industry": "Fintech",
+      "stage": "late-stage",
+      "location": "Bangalore",
+      "foundedYear": 2015,
+      "website": "https://phonepe.com",
+      "description": "India's leading digital payments platform built on UPI",
+      "founders": [
+        {
+          "name": "Sameer Nigam",
+          "role": "Founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/sameernigam",
+          "bio": "Founder and CEO of PhonePe. Building India's digital payments infrastructure.",
+          "education": "[{\"institution\": \"University of Arizona\", \"degree\": \"MS in Management Information Systems\", \"year\": 2003}]",
+          "experience": "[{\"company\": \"Flipkart\", \"role\": \"VP Engineering\", \"duration\": \"2011-2015\"}, {\"company\": \"Shopzilla\", \"role\": \"Director of Engineering\", \"duration\": \"2003-2011\"}]",
+          "skills": "[\"Engineering Leadership\", \"Payments\", \"UPI\", \"Platform Architecture\", \"Scaling Systems\"]"
+        },
+        {
+          "name": "Rahul Chari",
+          "role": "Co-founder & CTO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/rahulchari",
+          "bio": "Co-founder and CTO of PhonePe. Leading technology strategy and architecture.",
+          "education": "[{\"institution\": \"BITS Pilani\", \"degree\": \"B.E. Computer Science\", \"year\": 2001}]",
+          "experience": "[{\"company\": \"Flipkart\", \"role\": \"Principal Architect\", \"duration\": \"2012-2015\"}, {\"company\": \"Cleartrip\", \"role\": \"VP Engineering\", \"duration\": \"2008-2012\"}]",
+          "skills": "[\"System Architecture\", \"Distributed Systems\", \"Payments Infrastructure\", \"Engineering Management\"]"
+        },
+        {
+          "name": "Burzin Engineer",
+          "role": "Co-founder & CRO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/burzinengineer",
+          "bio": "Co-founder and Chief Reliability Officer of PhonePe.",
+          "education": "[{\"institution\": \"SP Jain\", \"degree\": \"MBA\", \"year\": 2007}]",
+          "experience": "[{\"company\": \"Flipkart\", \"role\": \"VP Engineering\", \"duration\": \"2012-2015\"}, {\"company\": \"National Semiconductor\", \"role\": \"Engineer\", \"duration\": \"2001-2005\"}]",
+          "skills": "[\"Reliability Engineering\", \"Operations\", \"Platform Scaling\", \"Technical Leadership\"]"
+        }
+      ]
+    },
+    {
+      "name": "Ola",
+      "domain": "Ride Hailing & Electric Vehicles",
+      "industry": "Mobility",
+      "stage": "late-stage",
+      "location": "Bangalore",
+      "foundedYear": 2010,
+      "website": "https://olacabs.com",
+      "description": "India's largest ride-hailing platform and electric vehicle manufacturer",
+      "founders": [
+        {
+          "name": "Bhavish Aggarwal",
+          "role": "Founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/bhavishaggarwal",
+          "bio": "Founder and CEO of Ola and Ola Electric. Building India's mobility future.",
+          "education": "[{\"institution\": \"IIT Bombay\", \"degree\": \"B.Tech in Computer Science\", \"year\": 2008}]",
+          "experience": "[{\"company\": \"Microsoft Research\", \"role\": \"Research Intern\", \"duration\": \"2007-2008\"}]",
+          "skills": "[\"Mobility\", \"Electric Vehicles\", \"Platform Building\", \"Hardware\", \"Manufacturing\"]"
+        },
+        {
+          "name": "Ankit Bhati",
+          "role": "Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/ankitbhati",
+          "bio": "Co-founder of Ola. Focus on technology and operations.",
+          "education": "[{\"institution\": \"IIT Bombay\", \"degree\": \"B.Tech in Computer Science\", \"year\": 2008}]",
+          "experience": "[{\"company\": \"Microsoft\", \"role\": \"Software Engineer\", \"duration\": \"2008-2010\"}]",
+          "skills": "[\"Software Engineering\", \"Operations\", \"Platform Development\", \"Team Building\"]"
+        }
+      ]
+    },
+    {
+      "name": "Paytm",
+      "domain": "Digital Payments & Financial Services",
+      "industry": "Fintech",
+      "stage": "public",
+      "location": "Noida",
+      "foundedYear": 2010,
+      "website": "https://paytm.com",
+      "description": "India's leading digital payments and financial services company",
+      "founders": [
+        {
+          "name": "Vijay Shekhar Sharma",
+          "role": "Founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/vijayshekhar",
+          "bio": "Founder and CEO of Paytm. Pioneer of digital payments in India.",
+          "education": "[{\"institution\": \"Delhi College of Engineering\", \"degree\": \"B.Tech in Electronics\", \"year\": 1997}]",
+          "experience": "[{\"company\": \"One97 Communications\", \"role\": \"Founder\", \"duration\": \"2000-present\"}]",
+          "skills": "[\"Fintech\", \"Digital Payments\", \"Consumer Products\", \"Entrepreneurship\", \"Financial Services\"]"
+        }
+      ]
+    },
+    {
+      "name": "Flipkart",
+      "domain": "E-commerce",
+      "industry": "E-commerce",
+      "stage": "acquired",
+      "location": "Bangalore",
+      "foundedYear": 2007,
+      "website": "https://flipkart.com",
+      "description": "India's largest e-commerce marketplace, acquired by Walmart",
+      "founders": [
+        {
+          "name": "Sachin Bansal",
+          "role": "Co-founder (Former)",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/sachinbansal",
+          "bio": "Co-founder of Flipkart. Currently founder of Navi Technologies.",
+          "education": "[{\"institution\": \"IIT Delhi\", \"degree\": \"B.Tech in Computer Science\", \"year\": 2005}]",
+          "experience": "[{\"company\": \"Amazon\", \"role\": \"Software Engineer\", \"duration\": \"2006-2007\"}, {\"company\": \"Flipkart\", \"role\": \"Co-founder & CEO\", \"duration\": \"2007-2018\"}]",
+          "skills": "[\"E-commerce\", \"Technology\", \"Scaling\", \"Product Strategy\", \"Entrepreneurship\"]"
+        },
+        {
+          "name": "Binny Bansal",
+          "role": "Co-founder (Former)",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/binnybansal",
+          "bio": "Co-founder of Flipkart. Former CEO and Group CEO of Flipkart.",
+          "education": "[{\"institution\": \"IIT Delhi\", \"degree\": \"B.Tech in Computer Science\", \"year\": 2005}]",
+          "experience": "[{\"company\": \"Sarnoff Corporation\", \"role\": \"Software Engineer\", \"duration\": \"2005-2007\"}, {\"company\": \"Flipkart\", \"role\": \"Co-founder & COO\", \"duration\": \"2007-2018\"}]",
+          "skills": "[\"Operations\", \"Technology\", \"Supply Chain\", \"E-commerce\", \"Leadership\"]"
+        }
+      ]
+    },
+    {
+      "name": "Freshworks",
+      "domain": "SaaS CRM & Customer Support",
+      "industry": "SaaS",
+      "stage": "public",
+      "location": "Chennai",
+      "foundedYear": 2010,
+      "website": "https://freshworks.com",
+      "description": "Global SaaS company offering customer engagement software",
+      "founders": [
+        {
+          "name": "Girish Mathrubootham",
+          "role": "Founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/giloram",
+          "bio": "Founder and CEO of Freshworks. Building software for businesses worldwide.",
+          "education": "[{\"institution\": \"Madras University\", \"degree\": \"B.Sc Physics\", \"year\": 1993}, {\"institution\": \"University of Madras\", \"degree\": \"MBA\", \"year\": 1995}]",
+          "experience": "[{\"company\": \"Zoho\", \"role\": \"VP Product Management\", \"duration\": \"2001-2010\"}]",
+          "skills": "[\"SaaS\", \"Product Management\", \"Customer Success\", \"Enterprise Software\", \"Go-to-Market\"]"
+        },
+        {
+          "name": "Shan Krishnasamy",
+          "role": "Co-founder & CTO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/shankrishnasamy",
+          "bio": "Co-founder and CTO of Freshworks. Leading product and engineering.",
+          "education": "[{\"institution\": \"College of Engineering Guindy\", \"degree\": \"B.Tech\", \"year\": 1996}]",
+          "experience": "[{\"company\": \"Zoho\", \"role\": \"Director of Engineering\", \"duration\": \"2003-2010\"}]",
+          "skills": "[\"Software Architecture\", \"Engineering Leadership\", \"SaaS Platforms\", \"Scalability\"]"
+        }
+      ]
+    },
+    {
+      "name": "Zoho",
+      "domain": "Business Software Suite",
+      "industry": "SaaS",
+      "stage": "profitable",
+      "location": "Chennai",
+      "foundedYear": 1996,
+      "website": "https://zoho.com",
+      "description": "Comprehensive suite of online business applications and cloud software",
+      "founders": [
+        {
+          "name": "Sridhar Vembu",
+          "role": "Founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/sridhar-vembu",
+          "bio": "Founder and CEO of Zoho Corporation. Building bootstrapped enterprise software.",
+          "education": "[{\"institution\": \"IIT Madras\", \"degree\": \"B.Tech in Electrical Engineering\", \"year\": 1989}, {\"institution\": \"Princeton University\", \"degree\": \"PhD in Electrical Engineering\", \"year\": 1994}]",
+          "experience": "[{\"company\": \"Qualcomm\", \"role\": \"Engineer\", \"duration\": \"1994-1996\"}]",
+          "skills": "[\"Enterprise Software\", \"Bootstrapping\", \"Product Development\", \"Technology Strategy\", \"Rural Development\"]"
+        }
+      ]
+    },
+    {
+      "name": "Nykaa",
+      "domain": "Beauty & Fashion E-commerce",
+      "industry": "E-commerce",
+      "stage": "public",
+      "location": "Mumbai",
+      "foundedYear": 2012,
+      "website": "https://nykaa.com",
+      "description": "India's leading beauty and lifestyle e-commerce platform",
+      "founders": [
+        {
+          "name": "Falguni Nayar",
+          "role": "Founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/falguninayar",
+          "bio": "Founder and CEO of Nykaa. Former investment banker turned entrepreneur.",
+          "education": "[{\"institution\": \"IIM Ahmedabad\", \"degree\": \"MBA\", \"year\": 1985}]",
+          "experience": "[{\"company\": \"Kotak Mahindra Bank\", \"role\": \"Managing Director\", \"duration\": \"1993-2012\"}]",
+          "skills": "[\"Retail\", \"E-commerce\", \"Beauty Industry\", \"Investment Banking\", \"Brand Building\"]"
+        }
+      ]
+    },
+    {
+      "name": "Meesho",
+      "domain": "Social Commerce",
+      "industry": "E-commerce",
+      "stage": "series-f",
+      "location": "Bangalore",
+      "foundedYear": 2015,
+      "website": "https://meesho.com",
+      "description": "Social commerce platform enabling small businesses and resellers",
+      "founders": [
+        {
+          "name": "Vidit Aatrey",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/viditatrey",
+          "bio": "Co-founder and CEO of Meesho. Building commerce for India's underserved.",
+          "education": "[{\"institution\": \"IIT Delhi\", \"degree\": \"B.Tech\", \"year\": 2012}]",
+          "experience": "[{\"company\": \"InMobi\", \"role\": \"Product Manager\", \"duration\": \"2012-2015\"}]",
+          "skills": "[\"Social Commerce\", \"Product Management\", \"SMB Enablement\", \"Growth\", \"Platform Building\"]"
+        },
+        {
+          "name": "Sanjeev Barnwal",
+          "role": "Co-founder & CTO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/sanjeevbarnwal",
+          "bio": "Co-founder and CTO of Meesho. Leading technology and engineering.",
+          "education": "[{\"institution\": \"IIT Delhi\", \"degree\": \"B.Tech\", \"year\": 2012}]",
+          "experience": "[{\"company\": \"Sony\", \"role\": \"Software Engineer\", \"duration\": \"2012-2015\"}]",
+          "skills": "[\"Mobile Development\", \"System Architecture\", \"Engineering Leadership\", \"Scalability\"]"
+        }
+      ]
+    },
+    {
+      "name": "Cure.fit",
+      "domain": "Health & Fitness",
+      "industry": "HealthTech",
+      "stage": "series-e",
+      "location": "Bangalore",
+      "foundedYear": 2016,
+      "website": "https://cult.fit",
+      "description": "Integrated health and fitness platform with gyms, mental health, and food",
+      "founders": [
+        {
+          "name": "Mukesh Bansal",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/mukeshbansal",
+          "bio": "Co-founder and CEO of Cure.fit. Previously founder of Myntra.",
+          "education": "[{\"institution\": \"IIT Kanpur\", \"degree\": \"B.Tech\", \"year\": 1997}]",
+          "experience": "[{\"company\": \"Myntra\", \"role\": \"Founder & CEO\", \"duration\": \"2007-2014\"}, {\"company\": \"Flipkart\", \"role\": \"Head of Commerce\", \"duration\": \"2014-2016\"}]",
+          "skills": "[\"E-commerce\", \"Consumer Products\", \"Health Tech\", \"Platform Building\", \"M&A\"]"
+        },
+        {
+          "name": "Ankit Nagori",
+          "role": "Co-founder (Former)",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/ankitnagori",
+          "bio": "Co-founder of Cure.fit. Previously Chief Business Officer at Flipkart.",
+          "education": "[{\"institution\": \"IIM Lucknow\", \"degree\": \"MBA\", \"year\": 2007}]",
+          "experience": "[{\"company\": \"Flipkart\", \"role\": \"Chief Business Officer\", \"duration\": \"2010-2016\"}]",
+          "skills": "[\"Operations\", \"Business Development\", \"Strategy\", \"Consumer Products\"]"
+        }
+      ]
+    },
+    {
+      "name": "Practo",
+      "domain": "Healthcare Platform",
+      "industry": "HealthTech",
+      "stage": "series-d",
+      "location": "Bangalore",
+      "foundedYear": 2008,
+      "website": "https://practo.com",
+      "description": "Healthcare platform connecting patients with doctors and healthcare providers",
+      "founders": [
+        {
+          "name": "Shashank ND",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/shashanknd",
+          "bio": "Co-founder and CEO of Practo. Building India's healthcare infrastructure.",
+          "education": "[{\"institution\": \"NIT Karnataka\", \"degree\": \"B.Tech in IT\", \"year\": 2007}]",
+          "experience": "[{\"company\": \"Texas Instruments\", \"role\": \"Software Engineer\", \"duration\": \"2007-2008\"}]",
+          "skills": "[\"Healthcare Tech\", \"Product Development\", \"Platform Building\", \"Consumer Health\"]"
+        },
+        {
+          "name": "Abhinav Lal",
+          "role": "Co-founder & CTO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/abhinavlal",
+          "bio": "Co-founder and CTO of Practo. Leading technology and engineering.",
+          "education": "[{\"institution\": \"NIT Karnataka\", \"degree\": \"B.Tech in IT\", \"year\": 2007}]",
+          "experience": "[{\"company\": \"Texas Instruments\", \"role\": \"Software Engineer\", \"duration\": \"2007-2008\"}]",
+          "skills": "[\"Software Architecture\", \"Healthcare Systems\", \"Engineering Leadership\", \"Mobile Development\"]"
+        }
+      ]
+    },
+    {
+      "name": "Pharmeasy",
+      "domain": "Online Pharmacy",
+      "industry": "HealthTech",
+      "stage": "series-e",
+      "location": "Mumbai",
+      "foundedYear": 2015,
+      "website": "https://pharmeasy.in",
+      "description": "India's leading online pharmacy and healthcare delivery platform",
+      "founders": [
+        {
+          "name": "Dharmil Sheth",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/dharmilsheth",
+          "bio": "Co-founder and CEO of PharmEasy. Making healthcare accessible to all Indians.",
+          "education": "[{\"institution\": \"Narsee Monjee Institute of Management Studies\", \"degree\": \"MBA\", \"year\": 2012}]",
+          "experience": "[{\"company\": \"Thane Bharat Sahakari Bank\", \"role\": \"Director\", \"duration\": \"2010-2015\"}]",
+          "skills": "[\"Healthcare\", \"E-commerce\", \"Operations\", \"Supply Chain\", \"Business Strategy\"]"
+        },
+        {
+          "name": "Dhaval Shah",
+          "role": "Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/dhavalshah",
+          "bio": "Co-founder of PharmEasy. Focus on technology and product.",
+          "education": "[{\"institution\": \"Mumbai University\", \"degree\": \"B.E. Computer Science\", \"year\": 2008}]",
+          "experience": "[{\"company\": \"Cognizant\", \"role\": \"Software Engineer\", \"duration\": \"2008-2012\"}]",
+          "skills": "[\"Product Management\", \"Technology\", \"Healthcare Tech\", \"Platform Development\"]"
+        }
+      ]
+    },
+    {
+      "name": "Lenskart",
+      "domain": "Eyewear E-commerce",
+      "industry": "E-commerce",
+      "stage": "series-g",
+      "location": "Delhi NCR",
+      "foundedYear": 2010,
+      "website": "https://lenskart.com",
+      "description": "India's largest eyewear retailer with online and offline presence",
+      "founders": [
+        {
+          "name": "Peyush Bansal",
+          "role": "Founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/peyushbansal",
+          "bio": "Founder and CEO of Lenskart. Building India's largest eyewear company.",
+          "education": "[{\"institution\": \"McGill University\", \"degree\": \"B.Eng Electrical Engineering\", \"year\": 2006}, {\"institution\": \"IIM Bangalore\", \"degree\": \"MBA (Dropped out)\", \"year\": 2007}]",
+          "experience": "[{\"company\": \"Microsoft\", \"role\": \"Program Manager\", \"duration\": \"2006-2007\"}]",
+          "skills": "[\"Retail\", \"E-commerce\", \"D2C\", \"Manufacturing\", \"Brand Building\"]"
+        }
+      ]
+    },
+    {
+      "name": "CarDekho",
+      "domain": "Auto Tech Platform",
+      "industry": "AutoTech",
+      "stage": "series-e",
+      "location": "Jaipur",
+      "foundedYear": 2008,
+      "website": "https://cardekho.com",
+      "description": "India's leading auto tech platform for buying and selling cars",
+      "founders": [
+        {
+          "name": "Amit Jain",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/amitjaincardekho",
+          "bio": "Co-founder and CEO of CarDekho. Building India's auto ecosystem.",
+          "education": "[{\"institution\": \"IIM Bangalore\", \"degree\": \"MBA\", \"year\": 2004}]",
+          "experience": "[{\"company\": \"GirnarSoft\", \"role\": \"Founder\", \"duration\": \"2007-present\"}]",
+          "skills": "[\"Auto Tech\", \"Consumer Products\", \"Platform Building\", \"Business Strategy\"]"
+        },
+        {
+          "name": "Anurag Jain",
+          "role": "Co-founder & COO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/anuragjain",
+          "bio": "Co-founder and COO of CarDekho. Leading operations and business development.",
+          "education": "[{\"institution\": \"Birla Institute of Technology\", \"degree\": \"B.Tech\", \"year\": 2001}]",
+          "experience": "[{\"company\": \"GirnarSoft\", \"role\": \"Co-founder\", \"duration\": \"2007-present\"}]",
+          "skills": "[\"Operations\", \"Business Development\", \"Auto Industry\", \"Partnership Management\"]"
+        }
+      ]
+    },
+    {
+      "name": "Cars24",
+      "domain": "Used Car Marketplace",
+      "industry": "AutoTech",
+      "stage": "series-f",
+      "location": "Gurugram",
+      "foundedYear": 2015,
+      "website": "https://cars24.com",
+      "description": "India's largest platform for buying and selling used cars",
+      "founders": [
+        {
+          "name": "Vikram Chopra",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/vikramchopra",
+          "bio": "Co-founder and CEO of Cars24. Transforming used car buying in India.",
+          "education": "[{\"institution\": \"Delhi University\", \"degree\": \"B.Com\", \"year\": 2007}]",
+          "experience": "[{\"company\": \"Microsoft\", \"role\": \"Business Development\", \"duration\": \"2010-2014\"}]",
+          "skills": "[\"Auto Tech\", \"Marketplace\", \"Growth Strategy\", \"Operations\", \"Consumer Tech\"]"
+        },
+        {
+          "name": "Mehul Agrawal",
+          "role": "Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/mehul-agrawal",
+          "bio": "Co-founder of Cars24. Focus on operations and technology.",
+          "education": "[{\"institution\": \"IIT Guwahati\", \"degree\": \"B.Tech\", \"year\": 2010}]",
+          "experience": "[{\"company\": \"Bain & Company\", \"role\": \"Consultant\", \"duration\": \"2010-2014\"}]",
+          "skills": "[\"Consulting\", \"Operations\", \"Technology\", \"Strategy\"]"
+        }
+      ]
+    },
+    {
+      "name": "Urban Company",
+      "domain": "Home Services Marketplace",
+      "industry": "Services",
+      "stage": "series-f",
+      "location": "Gurugram",
+      "foundedYear": 2014,
+      "website": "https://urbancompany.com",
+      "description": "India's largest home services marketplace for beauty, cleaning, repairs",
+      "founders": [
+        {
+          "name": "Abhiraj Singh Bhal",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/abhirajbhal",
+          "bio": "Co-founder and CEO of Urban Company. Building India's services marketplace.",
+          "education": "[{\"institution\": \"IIT Kanpur\", \"degree\": \"B.Tech in Mechanical Engineering\", \"year\": 2011}, {\"institution\": \"IIM Ahmedabad\", \"degree\": \"MBA\", \"year\": 2014}]",
+          "experience": "[{\"company\": \"Schlumberger\", \"role\": \"Field Engineer\", \"duration\": \"2011-2012\"}]",
+          "skills": "[\"Marketplace\", \"Operations\", \"Consumer Services\", \"Platform Building\", \"Growth\"]"
+        },
+        {
+          "name": "Varun Khaitan",
+          "role": "Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/varunkhaitan",
+          "bio": "Co-founder of Urban Company. Focus on technology and product.",
+          "education": "[{\"institution\": \"IIT Kanpur\", \"degree\": \"B.Tech\", \"year\": 2011}, {\"institution\": \"IIM Ahmedabad\", \"degree\": \"MBA\", \"year\": 2014}]",
+          "experience": "[{\"company\": \"Qualcomm\", \"role\": \"Engineer\", \"duration\": \"2011-2012\"}]",
+          "skills": "[\"Product Management\", \"Technology\", \"Consumer Tech\", \"Growth Strategy\"]"
+        },
+        {
+          "name": "Raghav Chandra",
+          "role": "Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/raghavchandra",
+          "bio": "Co-founder of Urban Company. Focus on operations and business.",
+          "education": "[{\"institution\": \"IIT Kanpur\", \"degree\": \"B.Tech\", \"year\": 2011}, {\"institution\": \"IIM Ahmedabad\", \"degree\": \"MBA\", \"year\": 2014}]",
+          "experience": "[{\"company\": \"Deutsche Bank\", \"role\": \"Analyst\", \"duration\": \"2011-2012\"}]",
+          "skills": "[\"Operations\", \"Business Development\", \"Finance\", \"Strategy\"]"
+        }
+      ]
+    },
+    {
+      "name": "ShareChat",
+      "domain": "Social Media Platform",
+      "industry": "Social Media",
+      "stage": "series-h",
+      "location": "Bangalore",
+      "foundedYear": 2015,
+      "website": "https://sharechat.com",
+      "description": "India's largest regional social media platform",
+      "founders": [
+        {
+          "name": "Ankush Sachdeva",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/ankushsachdeva",
+          "bio": "Co-founder and CEO of ShareChat. Building India's social media.",
+          "education": "[{\"institution\": \"IIT Kanpur\", \"degree\": \"B.Tech in Computer Science\", \"year\": 2014}]",
+          "experience": "[{\"company\": \"IIT Kanpur\", \"role\": \"Research\", \"duration\": \"2012-2014\"}]",
+          "skills": "[\"Social Media\", \"Consumer Products\", \"Growth\", \"Content Platforms\", \"Regional Markets\"]"
+        },
+        {
+          "name": "Farid Ahsan",
+          "role": "Co-founder & COO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/faridahsan",
+          "bio": "Co-founder and COO of ShareChat. Leading operations and business.",
+          "education": "[{\"institution\": \"IIT Kanpur\", \"degree\": \"B.Tech in Computer Science\", \"year\": 2014}]",
+          "experience": "[{\"company\": \"IIT Kanpur\", \"role\": \"Research\", \"duration\": \"2012-2014\"}]",
+          "skills": "[\"Operations\", \"Business Development\", \"Content Moderation\", \"Regional Expansion\"]"
+        },
+        {
+          "name": "Bhanu Singh",
+          "role": "Co-founder & CTO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/bhanu-pratap-singh",
+          "bio": "Co-founder and CTO of ShareChat. Leading technology and engineering.",
+          "education": "[{\"institution\": \"IIT Kanpur\", \"degree\": \"B.Tech in Computer Science\", \"year\": 2014}]",
+          "experience": "[{\"company\": \"IIT Kanpur\", \"role\": \"Research\", \"duration\": \"2012-2014\"}]",
+          "skills": "[\"Software Engineering\", \"ML/AI\", \"Content Recommendation\", \"Scalability\"]"
+        }
+      ]
+    },
+    {
+      "name": "Groww",
+      "domain": "Investment Platform",
+      "industry": "Fintech",
+      "stage": "series-e",
+      "location": "Bangalore",
+      "foundedYear": 2016,
+      "website": "https://groww.in",
+      "description": "India's fastest growing investment platform for stocks and mutual funds",
+      "founders": [
+        {
+          "name": "Lalit Keshre",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/lalitkeshre",
+          "bio": "Co-founder and CEO of Groww. Making investing simple for Indians.",
+          "education": "[{\"institution\": \"IIT Bombay\", \"degree\": \"B.Tech in Metallurgical Engineering\", \"year\": 2007}]",
+          "experience": "[{\"company\": \"Flipkart\", \"role\": \"Product Manager\", \"duration\": \"2011-2016\"}]",
+          "skills": "[\"Fintech\", \"Product Management\", \"Investment\", \"Consumer Products\", \"Growth\"]"
+        },
+        {
+          "name": "Harsh Jain",
+          "role": "Co-founder & COO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/harsh-jain",
+          "bio": "Co-founder and COO of Groww. Leading operations and business.",
+          "education": "[{\"institution\": \"IIM Lucknow\", \"degree\": \"MBA\", \"year\": 2011}]",
+          "experience": "[{\"company\": \"Flipkart\", \"role\": \"Product Manager\", \"duration\": \"2011-2016\"}]",
+          "skills": "[\"Operations\", \"Product Management\", \"Fintech\", \"Consumer Products\"]"
+        },
+        {
+          "name": "Neeraj Singh",
+          "role": "Co-founder & CTO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/neerajsingh",
+          "bio": "Co-founder and CTO of Groww. Leading technology and engineering.",
+          "education": "[{\"institution\": \"IIT Delhi\", \"degree\": \"B.Tech\", \"year\": 2007}]",
+          "experience": "[{\"company\": \"Flipkart\", \"role\": \"Senior Engineer\", \"duration\": \"2010-2016\"}]",
+          "skills": "[\"Software Engineering\", \"System Architecture\", \"Fintech Infrastructure\", \"Scalability\"]"
+        },
+        {
+          "name": "Ishan Bansal",
+          "role": "Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/ishanbansal",
+          "bio": "Co-founder of Groww. Focus on product and technology.",
+          "education": "[{\"institution\": \"IIT Delhi\", \"degree\": \"B.Tech\", \"year\": 2008}]",
+          "experience": "[{\"company\": \"Flipkart\", \"role\": \"Product Manager\", \"duration\": \"2012-2016\"}]",
+          "skills": "[\"Product Management\", \"Technology\", \"Consumer Products\"]"
+        }
+      ]
+    },
+    {
+      "name": "Jupiter",
+      "domain": "Neo Banking",
+      "industry": "Fintech",
+      "stage": "series-c",
+      "location": "Bangalore",
+      "foundedYear": 2019,
+      "website": "https://jupiter.money",
+      "description": "India's digital banking platform offering a 100% digital experience",
+      "founders": [
+        {
+          "name": "Jitendra Gupta",
+          "role": "Founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/jitendragupta",
+          "bio": "Founder and CEO of Jupiter. Previously founder of Citrus Pay.",
+          "education": "[{\"institution\": \"Birla Institute of Technology\", \"degree\": \"B.Tech\", \"year\": 2001}]",
+          "experience": "[{\"company\": \"Citrus Pay\", \"role\": \"Founder & CEO\", \"duration\": \"2011-2016\"}, {\"company\": \"PayU\", \"role\": \"Managing Director\", \"duration\": \"2016-2019\"}]",
+          "skills": "[\"Fintech\", \"Payments\", \"Digital Banking\", \"Product Strategy\", \"Entrepreneurship\"]"
+        }
+      ]
+    },
+    {
+      "name": "Upstox",
+      "domain": "Discount Broking",
+      "industry": "Fintech",
+      "stage": "series-c",
+      "location": "Mumbai",
+      "foundedYear": 2012,
+      "website": "https://upstox.com",
+      "description": "India's leading discount stock broker with modern trading platform",
+      "founders": [
+        {
+          "name": "Ravi Kumar",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/ravikumar-upstox",
+          "bio": "Co-founder and CEO of Upstox. Democratizing investing in India.",
+          "education": "[{\"institution\": \"IIT Bombay\", \"degree\": \"B.Tech\", \"year\": 2004}]",
+          "experience": "[{\"company\": \"RKSV\", \"role\": \"Founder\", \"duration\": \"2012-present\"}]",
+          "skills": "[\"Fintech\", \"Trading Platforms\", \"Financial Markets\", \"Technology\", \"Product Development\"]"
+        },
+        {
+          "name": "Shrini Viswanath",
+          "role": "Co-founder & CTO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/shriniviswanath",
+          "bio": "Co-founder and CTO of Upstox. Building robust trading infrastructure.",
+          "education": "[{\"institution\": \"IIT Bombay\", \"degree\": \"B.Tech\", \"year\": 2004}]",
+          "experience": "[{\"company\": \"RKSV\", \"role\": \"Co-founder\", \"duration\": \"2012-present\"}]",
+          "skills": "[\"Software Engineering\", \"Trading Systems\", \"Low Latency Systems\", \"Financial Technology\"]"
+        }
+      ]
+    },
+    {
+      "name": "Slice",
+      "domain": "Credit Cards for Youth",
+      "industry": "Fintech",
+      "stage": "series-b",
+      "location": "Bangalore",
+      "foundedYear": 2016,
+      "website": "https://sliceit.com",
+      "description": "Credit card and payment solution for young India",
+      "founders": [
+        {
+          "name": "Rajan Bajaj",
+          "role": "Founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/rajanbajaj",
+          "bio": "Founder and CEO of Slice. Building credit products for young Indians.",
+          "education": "[{\"institution\": \"IIT Kharagpur\", \"degree\": \"B.Tech in Computer Science\", \"year\": 2010}]",
+          "experience": "[{\"company\": \"Deutsche Bank\", \"role\": \"Technology Analyst\", \"duration\": \"2010-2012\"}, {\"company\": \"Flipkart\", \"role\": \"Product Manager\", \"duration\": \"2012-2016\"}]",
+          "skills": "[\"Fintech\", \"Credit Products\", \"Product Management\", \"Consumer Finance\"]"
+        }
+      ]
+    },
+    {
+      "name": "Chargebee",
+      "domain": "Subscription Billing",
+      "industry": "SaaS",
+      "stage": "series-g",
+      "location": "Chennai",
+      "foundedYear": 2011,
+      "website": "https://chargebee.com",
+      "description": "Subscription management and billing platform for SaaS businesses",
+      "founders": [
+        {
+          "name": "Krish Subramanian",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/krishsubramanian",
+          "bio": "Co-founder and CEO of Chargebee. Building subscription infrastructure.",
+          "education": "[{\"institution\": \"Thiagarajar College of Engineering\", \"degree\": \"B.E.\", \"year\": 2001}]",
+          "experience": "[{\"company\": \"Zoho\", \"role\": \"Product Manager\", \"duration\": \"2001-2011\"}]",
+          "skills": "[\"SaaS\", \"Subscription Business\", \"Product Management\", \"B2B\", \"Go-to-Market\"]"
+        },
+        {
+          "name": "Rajaraman Santhanam",
+          "role": "Co-founder & CTO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/rajaramansanthanam",
+          "bio": "Co-founder and CTO of Chargebee. Leading technology and architecture.",
+          "education": "[{\"institution\": \"College of Engineering Guindy\", \"degree\": \"B.E.\", \"year\": 2001}]",
+          "experience": "[{\"company\": \"Zoho\", \"role\": \"Senior Engineer\", \"duration\": \"2001-2011\"}]",
+          "skills": "[\"Software Architecture\", \"SaaS Platforms\", \"Billing Systems\", \"Engineering Leadership\"]"
+        },
+        {
+          "name": "Thiyagarajan Thiyagu",
+          "role": "Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/thiyagarajan",
+          "bio": "Co-founder of Chargebee. Focus on product and engineering.",
+          "education": "[{\"institution\": \"College of Engineering Guindy\", \"degree\": \"B.E.\", \"year\": 2001}]",
+          "experience": "[{\"company\": \"Zoho\", \"role\": \"Engineer\", \"duration\": \"2001-2011\"}]",
+          "skills": "[\"Software Engineering\", \"Product Development\", \"SaaS\"]"
+        },
+        {
+          "name": "Saravanan KP",
+          "role": "Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/saravanankp",
+          "bio": "Co-founder of Chargebee. Focus on customer success.",
+          "education": "[{\"institution\": \"College of Engineering Guindy\", \"degree\": \"B.E.\", \"year\": 2001}]",
+          "experience": "[{\"company\": \"Zoho\", \"role\": \"Engineer\", \"duration\": \"2001-2011\"}]",
+          "skills": "[\"Customer Success\", \"Engineering\", \"SaaS Operations\"]"
+        }
+      ]
+    },
+    {
+      "name": "Postman",
+      "domain": "API Development Platform",
+      "industry": "Developer Tools",
+      "stage": "series-d",
+      "location": "Bangalore",
+      "foundedYear": 2014,
+      "website": "https://postman.com",
+      "description": "World's leading API development and collaboration platform",
+      "founders": [
+        {
+          "name": "Abhinav Asthana",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/abhinavasthana",
+          "bio": "Co-founder and CEO of Postman. Building the API-first world.",
+          "education": "[{\"institution\": \"BITS Pilani\", \"degree\": \"B.E. Computer Science\", \"year\": 2010}]",
+          "experience": "[{\"company\": \"Yahoo\", \"role\": \"Software Engineer\", \"duration\": \"2010-2012\"}]",
+          "skills": "[\"Developer Tools\", \"API\", \"Product Strategy\", \"Platform Building\", \"Technical Leadership\"]"
+        },
+        {
+          "name": "Ankit Sobti",
+          "role": "Co-founder & CTO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/ankitsobti",
+          "bio": "Co-founder and CTO of Postman. Leading engineering and architecture.",
+          "education": "[{\"institution\": \"BITS Pilani\", \"degree\": \"B.E. Computer Science\", \"year\": 2010}]",
+          "experience": "[{\"company\": \"Yahoo\", \"role\": \"Software Engineer\", \"duration\": \"2010-2012\"}]",
+          "skills": "[\"Software Architecture\", \"API Infrastructure\", \"Engineering Leadership\", \"Distributed Systems\"]"
+        }
+      ]
+    },
+    {
+      "name": "BrowserStack",
+      "domain": "Testing Infrastructure",
+      "industry": "Developer Tools",
+      "stage": "series-b",
+      "location": "Mumbai",
+      "foundedYear": 2011,
+      "website": "https://browserstack.com",
+      "description": "Cloud-based testing platform for web and mobile applications",
+      "founders": [
+        {
+          "name": "Ritesh Arora",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/ritesharora",
+          "bio": "Co-founder and CEO of BrowserStack. Building testing infrastructure.",
+          "education": "[{\"institution\": \"IIT Bombay\", \"degree\": \"B.Tech in Computer Science\", \"year\": 2007}]",
+          "experience": "[{\"company\": \"Various Startups\", \"role\": \"Engineer\", \"duration\": \"2007-2011\"}]",
+          "skills": "[\"Testing Infrastructure\", \"Developer Tools\", \"Cloud Computing\", \"Product Strategy\"]"
+        },
+        {
+          "name": "Nakul Aggarwal",
+          "role": "Co-founder & CTO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/nakulaggarwal",
+          "bio": "Co-founder and CTO of BrowserStack. Leading engineering and R&D.",
+          "education": "[{\"institution\": \"IIT Bombay\", \"degree\": \"B.Tech in Computer Science\", \"year\": 2007}]",
+          "experience": "[{\"company\": \"Various Startups\", \"role\": \"Engineer\", \"duration\": \"2007-2011\"}]",
+          "skills": "[\"Software Engineering\", \"Infrastructure\", \"Virtualization\", \"Testing Systems\"]"
+        }
+      ]
+    },
+    {
+      "name": "Druva",
+      "domain": "Cloud Data Protection",
+      "industry": "Enterprise SaaS",
+      "stage": "series-h",
+      "location": "Pune",
+      "foundedYear": 2008,
+      "website": "https://druva.com",
+      "description": "Cloud data protection and management platform for enterprises",
+      "founders": [
+        {
+          "name": "Jaspreet Singh",
+          "role": "Founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/jaspreetsingh",
+          "bio": "Founder and CEO of Druva. Pioneer in cloud data protection.",
+          "education": "[{\"institution\": \"Delhi University\", \"degree\": \"B.Sc Computer Science\", \"year\": 1999}]",
+          "experience": "[{\"company\": \"Veritas\", \"role\": \"Senior Engineer\", \"duration\": \"2000-2008\"}]",
+          "skills": "[\"Enterprise Software\", \"Cloud Computing\", \"Data Protection\", \"Security\", \"B2B\"]"
+        }
+      ]
+    },
+    {
+      "name": "Icertis",
+      "domain": "Contract Management",
+      "industry": "Enterprise SaaS",
+      "stage": "series-f",
+      "location": "Pune",
+      "foundedYear": 2009,
+      "website": "https://icertis.com",
+      "description": "AI-powered contract management platform for enterprises",
+      "founders": [
+        {
+          "name": "Samir Bodas",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/samirbodas",
+          "bio": "Co-founder and CEO of Icertis. Transforming contract management with AI.",
+          "education": "[{\"institution\": \"IIT Bombay\", \"degree\": \"B.Tech\", \"year\": 1991}, {\"institution\": \"University of Southern California\", \"degree\": \"MS Computer Science\", \"year\": 1993}]",
+          "experience": "[{\"company\": \"Microsoft\", \"role\": \"General Manager\", \"duration\": \"1996-2009\"}]",
+          "skills": "[\"Enterprise Software\", \"AI/ML\", \"Contract Management\", \"B2B SaaS\", \"Go-to-Market\"]"
+        },
+        {
+          "name": "Monish Darda",
+          "role": "Co-founder & CTO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/monishdarda",
+          "bio": "Co-founder and CTO of Icertis. Leading technology and engineering.",
+          "education": "[{\"institution\": \"College of Engineering Pune\", \"degree\": \"B.E.\", \"year\": 1995}]",
+          "experience": "[{\"company\": \"Microsoft\", \"role\": \"Principal Engineer\", \"duration\": \"1996-2009\"}]",
+          "skills": "[\"Software Architecture\", \"Enterprise Systems\", \"AI/ML\", \"Cloud Infrastructure\"]"
+        }
+      ]
+    },
+    {
+      "name": "Whatfix",
+      "domain": "Digital Adoption Platform",
+      "industry": "SaaS",
+      "stage": "series-d",
+      "location": "Bangalore",
+      "foundedYear": 2014,
+      "website": "https://whatfix.com",
+      "description": "Digital adoption platform for enterprise software training",
+      "founders": [
+        {
+          "name": "Khadim Batti",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/khadimbatti",
+          "bio": "Co-founder and CEO of Whatfix. Simplifying software adoption.",
+          "education": "[{\"institution\": \"Birla Institute of Technology\", \"degree\": \"B.Tech in Computer Science\", \"year\": 2007}]",
+          "experience": "[{\"company\": \"Mindtree\", \"role\": \"Software Engineer\", \"duration\": \"2007-2010\"}, {\"company\": \"Jigserv\", \"role\": \"Founder\", \"duration\": \"2010-2014\"}]",
+          "skills": "[\"SaaS\", \"Enterprise Software\", \"Product Strategy\", \"Digital Adoption\", \"B2B\"]"
+        },
+        {
+          "name": "Vara Kumar",
+          "role": "Co-founder & CTO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/varakumar",
+          "bio": "Co-founder and CTO of Whatfix. Leading technology and product.",
+          "education": "[{\"institution\": \"NIT Warangal\", \"degree\": \"B.Tech\", \"year\": 2007}]",
+          "experience": "[{\"company\": \"Adobe\", \"role\": \"Software Engineer\", \"duration\": \"2007-2014\"}]",
+          "skills": "[\"Software Engineering\", \"Product Development\", \"Enterprise Platforms\", \"Technical Leadership\"]"
+        }
+      ]
+    },
+    {
+      "name": "Yellow.ai",
+      "domain": "Conversational AI",
+      "industry": "AI/ML",
+      "stage": "series-c",
+      "location": "Bangalore",
+      "foundedYear": 2016,
+      "website": "https://yellow.ai",
+      "description": "Enterprise conversational AI platform for customer service automation",
+      "founders": [
+        {
+          "name": "Raghu Ravinutala",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/raghuravinutala",
+          "bio": "Co-founder and CEO of Yellow.ai. Building enterprise AI for conversations.",
+          "education": "[{\"institution\": \"IIT Madras\", \"degree\": \"B.Tech\", \"year\": 2007}]",
+          "experience": "[{\"company\": \"Samsung\", \"role\": \"Product Manager\", \"duration\": \"2007-2012\"}, {\"company\": \"Stayzilla\", \"role\": \"VP Product\", \"duration\": \"2012-2016\"}]",
+          "skills": "[\"Conversational AI\", \"Enterprise Software\", \"Product Management\", \"NLP\", \"Automation\"]"
+        },
+        {
+          "name": "Jaya Kishore Reddy",
+          "role": "Co-founder & CTO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/jayakishorereddy",
+          "bio": "Co-founder and CTO of Yellow.ai. Leading AI and engineering.",
+          "education": "[{\"institution\": \"IIT Madras\", \"degree\": \"B.Tech\", \"year\": 2007}]",
+          "experience": "[{\"company\": \"Samsung\", \"role\": \"Software Engineer\", \"duration\": \"2007-2012\"}]",
+          "skills": "[\"AI/ML\", \"NLP\", \"Software Architecture\", \"Conversational Systems\", \"Engineering Leadership\"]"
+        }
+      ]
+    },
+    {
+      "name": "Hasura",
+      "domain": "GraphQL & API Infrastructure",
+      "industry": "Developer Tools",
+      "stage": "series-c",
+      "location": "Bangalore",
+      "foundedYear": 2018,
+      "website": "https://hasura.io",
+      "description": "Instant GraphQL APIs on any database with built-in auth",
+      "founders": [
+        {
+          "name": "Tanmai Gopal",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/tanmaigopal",
+          "bio": "Co-founder and CEO of Hasura. Building API infrastructure for developers.",
+          "education": "[{\"institution\": \"IIT Madras\", \"degree\": \"B.Tech in Computer Science\", \"year\": 2012}]",
+          "experience": "[{\"company\": \"Project Hannah\", \"role\": \"Founder\", \"duration\": \"2014-2017\"}]",
+          "skills": "[\"Developer Tools\", \"GraphQL\", \"API Infrastructure\", \"Open Source\", \"Technical Leadership\"]"
+        },
+        {
+          "name": "Rajoshi Ghosh",
+          "role": "Co-founder & COO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/rajoshighosh",
+          "bio": "Co-founder and COO of Hasura. Leading operations and community.",
+          "education": "[{\"institution\": \"IIT Kharagpur\", \"degree\": \"B.Tech\", \"year\": 2012}]",
+          "experience": "[{\"company\": \"Project Hannah\", \"role\": \"Co-founder\", \"duration\": \"2014-2017\"}]",
+          "skills": "[\"Operations\", \"Community Building\", \"Developer Relations\", \"Go-to-Market\"]"
+        }
+      ]
+    },
+    {
+      "name": "Innovaccer",
+      "domain": "Healthcare Data Platform",
+      "industry": "HealthTech",
+      "stage": "series-e",
+      "location": "Noida",
+      "foundedYear": 2014,
+      "website": "https://innovaccer.com",
+      "description": "Healthcare data platform enabling value-based care",
+      "founders": [
+        {
+          "name": "Abhinav Shashank",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/abhinavshashank",
+          "bio": "Co-founder and CEO of Innovaccer. Building healthcare data infrastructure.",
+          "education": "[{\"institution\": \"IIT Kharagpur\", \"degree\": \"B.Tech\", \"year\": 2014}]",
+          "experience": "[{\"company\": \"Various Startups\", \"role\": \"Engineer\", \"duration\": \"2012-2014\"}]",
+          "skills": "[\"Healthcare Tech\", \"Data Platforms\", \"Enterprise Software\", \"Product Strategy\", \"Healthcare Analytics\"]"
+        },
+        {
+          "name": "Kanav Hasija",
+          "role": "Co-founder & CRO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/kanavhasija",
+          "bio": "Co-founder and Chief Revenue Officer of Innovaccer.",
+          "education": "[{\"institution\": \"IIT Kharagpur\", \"degree\": \"B.Tech\", \"year\": 2014}]",
+          "experience": "[{\"company\": \"Various Startups\", \"role\": \"Business Development\", \"duration\": \"2012-2014\"}]",
+          "skills": "[\"Sales\", \"Business Development\", \"Healthcare Market\", \"Enterprise Sales\"]"
+        },
+        {
+          "name": "Sandeep Gupta",
+          "role": "Co-founder & COO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/sandeepguptainnovaccer",
+          "bio": "Co-founder and COO of Innovaccer. Leading operations.",
+          "education": "[{\"institution\": \"IIT Kharagpur\", \"degree\": \"B.Tech\", \"year\": 2014}]",
+          "experience": "[{\"company\": \"Various Startups\", \"role\": \"Operations\", \"duration\": \"2012-2014\"}]",
+          "skills": "[\"Operations\", \"Healthcare Operations\", \"Process Optimization\", \"Scaling\"]"
+        }
+      ]
+    },
+    {
+      "name": "Mfine",
+      "domain": "Digital Healthcare",
+      "industry": "HealthTech",
+      "stage": "series-c",
+      "location": "Bangalore",
+      "foundedYear": 2017,
+      "website": "https://mfine.co",
+      "description": "AI-powered digital healthcare platform for consultations",
+      "founders": [
+        {
+          "name": "Prasad Kompalli",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/prasadkompalli",
+          "bio": "Co-founder and CEO of Mfine. Building AI-powered healthcare.",
+          "education": "[{\"institution\": \"IIT Madras\", \"degree\": \"B.Tech\", \"year\": 1998}]",
+          "experience": "[{\"company\": \"Myntra\", \"role\": \"CTO\", \"duration\": \"2010-2016\"}, {\"company\": \"Sasken\", \"role\": \"VP Engineering\", \"duration\": \"2004-2010\"}]",
+          "skills": "[\"Healthcare Tech\", \"AI/ML\", \"Technology Leadership\", \"Platform Building\", \"Consumer Health\"]"
+        },
+        {
+          "name": "Ashutosh Lawania",
+          "role": "Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/ashutoshlawania",
+          "bio": "Co-founder of Mfine. Focus on operations and business.",
+          "education": "[{\"institution\": \"IIT Kharagpur\", \"degree\": \"B.Tech\", \"year\": 2004}]",
+          "experience": "[{\"company\": \"Myntra\", \"role\": \"VP Operations\", \"duration\": \"2010-2016\"}]",
+          "skills": "[\"Operations\", \"Healthcare Operations\", \"Business Development\", \"Scaling\"]"
+        }
+      ]
+    },
+    {
+      "name": "Spinny",
+      "domain": "Used Car Marketplace",
+      "industry": "AutoTech",
+      "stage": "series-e",
+      "location": "Gurugram",
+      "foundedYear": 2015,
+      "website": "https://spinny.com",
+      "description": "Full-stack used car retailing platform with warranty",
+      "founders": [
+        {
+          "name": "Niraj Singh",
+          "role": "Founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/nirajsingh",
+          "bio": "Founder and CEO of Spinny. Transforming used car buying experience.",
+          "education": "[{\"institution\": \"IIT Delhi\", \"degree\": \"B.Tech\", \"year\": 2007}]",
+          "experience": "[{\"company\": \"Cisco\", \"role\": \"Software Engineer\", \"duration\": \"2007-2010\"}, {\"company\": \"Ola\", \"role\": \"Head of Operations\", \"duration\": \"2012-2015\"}]",
+          "skills": "[\"Auto Tech\", \"Operations\", \"Consumer Products\", \"Retail\", \"Growth Strategy\"]"
+        }
+      ]
+    },
+    {
+      "name": "Dukaan",
+      "domain": "E-commerce Platform",
+      "industry": "E-commerce",
+      "stage": "series-b",
+      "location": "Bangalore",
+      "foundedYear": 2020,
+      "website": "https://mydukaan.io",
+      "description": "No-code e-commerce platform for small businesses",
+      "founders": [
+        {
+          "name": "Suumit Shah",
+          "role": "Founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/suumitshah",
+          "bio": "Founder and CEO of Dukaan. Enabling digital commerce for everyone.",
+          "education": "[{\"institution\": \"VIT Vellore\", \"degree\": \"B.Tech\", \"year\": 2014}]",
+          "experience": "[{\"company\": \"Musk Marketing\", \"role\": \"Founder\", \"duration\": \"2014-2020\"}]",
+          "skills": "[\"E-commerce\", \"No-code Platforms\", \"SMB Tech\", \"Marketing\", \"Product Development\"]"
+        }
+      ]
+    },
+    {
+      "name": "Shiprocket",
+      "domain": "E-commerce Logistics",
+      "industry": "Logistics",
+      "stage": "series-e",
+      "location": "Delhi NCR",
+      "foundedYear": 2017,
+      "website": "https://shiprocket.in",
+      "description": "India's largest e-commerce enablement platform for shipping",
+      "founders": [
+        {
+          "name": "Saahil Goel",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/saahilgoel",
+          "bio": "Co-founder and CEO of Shiprocket. Building e-commerce infrastructure.",
+          "education": "[{\"institution\": \"Delhi University\", \"degree\": \"B.Com\", \"year\": 2009}]",
+          "experience": "[{\"company\": \"Kartrocket\", \"role\": \"Founder\", \"duration\": \"2012-2017\"}]",
+          "skills": "[\"E-commerce\", \"Logistics\", \"SMB Tech\", \"Platform Building\", \"Operations\"]"
+        },
+        {
+          "name": "Vishesh Khurana",
+          "role": "Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/visheshkhurana",
+          "bio": "Co-founder of Shiprocket. Focus on technology and product.",
+          "education": "[{\"institution\": \"Delhi University\", \"degree\": \"B.Tech\", \"year\": 2009}]",
+          "experience": "[{\"company\": \"Kartrocket\", \"role\": \"Co-founder\", \"duration\": \"2012-2017\"}]",
+          "skills": "[\"Technology\", \"Product Management\", \"E-commerce Tech\", \"Logistics Tech\"]"
+        },
+        {
+          "name": "Gautam Kapoor",
+          "role": "Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/gautamkapoor",
+          "bio": "Co-founder of Shiprocket. Focus on business development.",
+          "education": "[{\"institution\": \"Delhi University\", \"degree\": \"B.Com\", \"year\": 2009}]",
+          "experience": "[{\"company\": \"Kartrocket\", \"role\": \"Co-founder\", \"duration\": \"2012-2017\"}]",
+          "skills": "[\"Business Development\", \"Partnerships\", \"E-commerce\", \"SMB Relations\"]"
+        }
+      ]
+    },
+    {
+      "name": "Delhivery",
+      "domain": "Logistics & Supply Chain",
+      "industry": "Logistics",
+      "stage": "public",
+      "location": "Gurugram",
+      "foundedYear": 2011,
+      "website": "https://delhivery.com",
+      "description": "India's largest fully-integrated logistics company",
+      "founders": [
+        {
+          "name": "Sahil Barua",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/sahilbarua",
+          "bio": "Co-founder and CEO of Delhivery. Building India's logistics backbone.",
+          "education": "[{\"institution\": \"IIM Bangalore\", \"degree\": \"MBA\", \"year\": 2007}]",
+          "experience": "[{\"company\": \"Bain & Company\", \"role\": \"Consultant\", \"duration\": \"2007-2011\"}]",
+          "skills": "[\"Logistics\", \"Operations\", \"Supply Chain\", \"Strategy\", \"Scaling\"]"
+        },
+        {
+          "name": "Mohit Tandon",
+          "role": "Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/mohittandon",
+          "bio": "Co-founder of Delhivery. Focus on technology and operations.",
+          "education": "[{\"institution\": \"Delhi College of Engineering\", \"degree\": \"B.Tech\", \"year\": 2005}]",
+          "experience": "[{\"company\": \"Various Companies\", \"role\": \"Technology Roles\", \"duration\": \"2005-2011\"}]",
+          "skills": "[\"Technology\", \"Operations\", \"Logistics Tech\", \"System Design\"]"
+        },
+        {
+          "name": "Suraj Saharan",
+          "role": "Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/surajsaharan",
+          "bio": "Co-founder of Delhivery. Focus on operations and network.",
+          "education": "[{\"institution\": \"Birla Institute of Technology\", \"degree\": \"B.Tech\", \"year\": 2005}]",
+          "experience": "[{\"company\": \"Fedex\", \"role\": \"Operations\", \"duration\": \"2005-2011\"}]",
+          "skills": "[\"Operations\", \"Network Planning\", \"Logistics Operations\", \"Supply Chain\"]"
+        },
+        {
+          "name": "Bhavesh Manglani",
+          "role": "Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/bhaveshmanglani",
+          "bio": "Co-founder of Delhivery. Focus on business and partnerships.",
+          "education": "[{\"institution\": \"IIM Bangalore\", \"degree\": \"MBA\", \"year\": 2007}]",
+          "experience": "[{\"company\": \"Bain & Company\", \"role\": \"Consultant\", \"duration\": \"2007-2011\"}]",
+          "skills": "[\"Business Development\", \"Strategy\", \"Partnerships\", \"Corporate Development\"]"
+        },
+        {
+          "name": "Kapil Bharati",
+          "role": "Co-founder & CTO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/kapilbharati",
+          "bio": "Co-founder and CTO of Delhivery. Leading technology.",
+          "education": "[{\"institution\": \"IIT Kharagpur\", \"degree\": \"B.Tech\", \"year\": 2007}]",
+          "experience": "[{\"company\": \"Various Startups\", \"role\": \"Engineer\", \"duration\": \"2007-2011\"}]",
+          "skills": "[\"Software Engineering\", \"Logistics Tech\", \"System Architecture\", \"Engineering Leadership\"]"
+        }
+      ]
+    },
+    {
+      "name": "Blackbuck",
+      "domain": "Trucking & Freight",
+      "industry": "Logistics",
+      "stage": "series-e",
+      "location": "Bangalore",
+      "foundedYear": 2015,
+      "website": "https://blackbuck.com",
+      "description": "India's largest digital trucking platform connecting shippers and truckers",
+      "founders": [
+        {
+          "name": "Rajesh Yabaji",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/rajeshyabaji",
+          "bio": "Co-founder and CEO of Blackbuck. Digitizing India's trucking industry.",
+          "education": "[{\"institution\": \"IIT Kharagpur\", \"degree\": \"B.Tech\", \"year\": 2008}]",
+          "experience": "[{\"company\": \"ITC\", \"role\": \"Manager\", \"duration\": \"2008-2013\"}, {\"company\": \"Flipkart\", \"role\": \"Business Operations\", \"duration\": \"2013-2015\"}]",
+          "skills": "[\"Logistics\", \"Trucking\", \"Marketplace\", \"Operations\", \"Scaling\"]"
+        },
+        {
+          "name": "Chanakya Hridaya",
+          "role": "Co-founder & CTO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/chanakyahridaya",
+          "bio": "Co-founder and CTO of Blackbuck. Leading technology and product.",
+          "education": "[{\"institution\": \"IIT Kharagpur\", \"degree\": \"B.Tech\", \"year\": 2008}]",
+          "experience": "[{\"company\": \"Flipkart\", \"role\": \"Software Engineer\", \"duration\": \"2010-2015\"}]",
+          "skills": "[\"Software Engineering\", \"Logistics Tech\", \"Mobile Development\", \"Platform Building\"]"
+        },
+        {
+          "name": "Ramasubramaniam B",
+          "role": "Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/ramasubramaniamb",
+          "bio": "Co-founder of Blackbuck. Focus on supply and operations.",
+          "education": "[{\"institution\": \"IIT Kharagpur\", \"degree\": \"B.Tech\", \"year\": 2008}]",
+          "experience": "[{\"company\": \"Flipkart\", \"role\": \"Operations\", \"duration\": \"2012-2015\"}]",
+          "skills": "[\"Operations\", \"Supply Chain\", \"Fleet Management\", \"Logistics Operations\"]"
+        }
+      ]
+    },
+    {
+      "name": "Zetwerk",
+      "domain": "Manufacturing Marketplace",
+      "industry": "Manufacturing",
+      "stage": "series-e",
+      "location": "Bangalore",
+      "foundedYear": 2018,
+      "website": "https://zetwerk.com",
+      "description": "B2B manufacturing marketplace connecting enterprises with manufacturers",
+      "founders": [
+        {
+          "name": "Amrit Acharya",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/amritacharya",
+          "bio": "Co-founder and CEO of Zetwerk. Building manufacturing infrastructure.",
+          "education": "[{\"institution\": \"IIT Madras\", \"degree\": \"B.Tech\", \"year\": 2010}, {\"institution\": \"IIM Ahmedabad\", \"degree\": \"MBA\", \"year\": 2014}]",
+          "experience": "[{\"company\": \"McKinsey & Company\", \"role\": \"Engagement Manager\", \"duration\": \"2014-2018\"}]",
+          "skills": "[\"Manufacturing\", \"B2B Marketplace\", \"Operations\", \"Strategy\", \"Consulting\"]"
+        },
+        {
+          "name": "Srinath Ramakkrushnan",
+          "role": "Co-founder & COO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/srinathramakkrushnan",
+          "bio": "Co-founder and COO of Zetwerk. Leading operations and supply.",
+          "education": "[{\"institution\": \"IIT Madras\", \"degree\": \"B.Tech\", \"year\": 2010}, {\"institution\": \"IIM Ahmedabad\", \"degree\": \"MBA\", \"year\": 2014}]",
+          "experience": "[{\"company\": \"McKinsey & Company\", \"role\": \"Consultant\", \"duration\": \"2014-2018\"}]",
+          "skills": "[\"Operations\", \"Supply Chain\", \"Manufacturing Operations\", \"Process Optimization\"]"
+        },
+        {
+          "name": "Vishal Chaudhary",
+          "role": "Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/vishalchaudhary",
+          "bio": "Co-founder of Zetwerk. Focus on technology and product.",
+          "education": "[{\"institution\": \"IIT Delhi\", \"degree\": \"B.Tech\", \"year\": 2010}]",
+          "experience": "[{\"company\": \"Various Startups\", \"role\": \"Technology Roles\", \"duration\": \"2010-2018\"}]",
+          "skills": "[\"Technology\", \"Product Management\", \"B2B Platforms\", \"Engineering\"]"
+        },
+        {
+          "name": "Rahul Sharma",
+          "role": "Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/rahulsharmaubermensch",
+          "bio": "Co-founder of Zetwerk. Focus on business development.",
+          "education": "[{\"institution\": \"IIT Delhi\", \"degree\": \"B.Tech\", \"year\": 2010}]",
+          "experience": "[{\"company\": \"Flipkart\", \"role\": \"Business Development\", \"duration\": \"2012-2018\"}]",
+          "skills": "[\"Business Development\", \"Partnerships\", \"Enterprise Sales\", \"Manufacturing\"]"
+        }
+      ]
+    },
+    {
+      "name": "OfBusiness",
+      "domain": "B2B Commerce & Lending",
+      "industry": "B2B Commerce",
+      "stage": "series-g",
+      "location": "Gurugram",
+      "foundedYear": 2016,
+      "website": "https://ofbusiness.com",
+      "description": "B2B commerce and financing platform for SME manufacturers",
+      "founders": [
+        {
+          "name": "Asish Mohapatra",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/asishmohapatra",
+          "bio": "Co-founder and CEO of OfBusiness. Building B2B commerce infrastructure.",
+          "education": "[{\"institution\": \"IIT Kanpur\", \"degree\": \"B.Tech\", \"year\": 2007}, {\"institution\": \"IIM Lucknow\", \"degree\": \"MBA\", \"year\": 2012}]",
+          "experience": "[{\"company\": \"Matrix Partners\", \"role\": \"Principal\", \"duration\": \"2012-2016\"}]",
+          "skills": "[\"B2B Commerce\", \"Lending\", \"Supply Chain Finance\", \"SMB Tech\", \"Venture Capital\"]"
+        },
+        {
+          "name": "Ruchi Kalra",
+          "role": "Co-founder & CFO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/ruchikalra",
+          "bio": "Co-founder and CFO of OfBusiness. Leading finance and lending.",
+          "education": "[{\"institution\": \"Delhi University\", \"degree\": \"B.Com\", \"year\": 2003}, {\"institution\": \"IIM Bangalore\", \"degree\": \"MBA\", \"year\": 2007}]",
+          "experience": "[{\"company\": \"Matrix Partners\", \"role\": \"VP Finance\", \"duration\": \"2010-2016\"}]",
+          "skills": "[\"Finance\", \"Lending\", \"Corporate Finance\", \"Treasury\", \"SMB Lending\"]"
+        }
+      ]
+    },
+    {
+      "name": "Curefoods",
+      "domain": "Cloud Kitchen",
+      "industry": "FoodTech",
+      "stage": "series-b",
+      "location": "Bangalore",
+      "foundedYear": 2020,
+      "website": "https://curefoods.in",
+      "description": "House of cloud kitchen brands including EatFit",
+      "founders": [
+        {
+          "name": "Ankit Nagori",
+          "role": "Founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/ankitnagori",
+          "bio": "Founder and CEO of Curefoods. Previously CBO at Flipkart and co-founder of Cure.fit.",
+          "education": "[{\"institution\": \"IIM Lucknow\", \"degree\": \"MBA\", \"year\": 2007}]",
+          "experience": "[{\"company\": \"Flipkart\", \"role\": \"Chief Business Officer\", \"duration\": \"2010-2016\"}, {\"company\": \"Cure.fit\", \"role\": \"Co-founder\", \"duration\": \"2016-2020\"}]",
+          "skills": "[\"Food Tech\", \"Cloud Kitchen\", \"Operations\", \"Consumer Products\", \"Scaling\"]"
+        }
+      ]
+    },
+    {
+      "name": "Rebel Foods",
+      "domain": "Cloud Kitchen",
+      "industry": "FoodTech",
+      "stage": "series-f",
+      "location": "Mumbai",
+      "foundedYear": 2011,
+      "website": "https://rebelfoods.com",
+      "description": "World's largest internet restaurant company with brands like Faasos and Behrouz",
+      "founders": [
+        {
+          "name": "Jaydeep Barman",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/jaydeepbarman",
+          "bio": "Co-founder and CEO of Rebel Foods. Building the world's largest cloud kitchen.",
+          "education": "[{\"institution\": \"BITS Pilani\", \"degree\": \"B.E.\", \"year\": 1999}, {\"institution\": \"INSEAD\", \"degree\": \"MBA\", \"year\": 2004}]",
+          "experience": "[{\"company\": \"McKinsey & Company\", \"role\": \"Engagement Manager\", \"duration\": \"2004-2011\"}]",
+          "skills": "[\"Food Tech\", \"Cloud Kitchen\", \"Operations\", \"Brand Building\", \"Consulting\"]"
+        },
+        {
+          "name": "Kallol Banerjee",
+          "role": "Co-founder & COO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/kallolbanerjee",
+          "bio": "Co-founder and COO of Rebel Foods. Leading operations and expansion.",
+          "education": "[{\"institution\": \"IIT Kharagpur\", \"degree\": \"B.Tech\", \"year\": 1999}]",
+          "experience": "[{\"company\": \"McKinsey & Company\", \"role\": \"Consultant\", \"duration\": \"2001-2011\"}]",
+          "skills": "[\"Operations\", \"Supply Chain\", \"Food Operations\", \"Scaling\", \"International Expansion\"]"
+        }
+      ]
+    },
+    {
+      "name": "Simplilearn",
+      "domain": "Professional Education",
+      "industry": "EdTech",
+      "stage": "acquired",
+      "location": "Bangalore",
+      "foundedYear": 2010,
+      "website": "https://simplilearn.com",
+      "description": "Online bootcamp for digital economy skills training",
+      "founders": [
+        {
+          "name": "Krishna Kumar",
+          "role": "Founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/krishnakumar",
+          "bio": "Founder and CEO of Simplilearn. Acquired by Blackstone.",
+          "education": "[{\"institution\": \"IIT Madras\", \"degree\": \"B.Tech\", \"year\": 1995}, {\"institution\": \"Stanford University\", \"degree\": \"MBA\", \"year\": 2001}]",
+          "experience": "[{\"company\": \"Various Companies\", \"role\": \"Technology & Management Roles\", \"duration\": \"1995-2010\"}]",
+          "skills": "[\"EdTech\", \"Professional Training\", \"Online Learning\", \"B2B Education\", \"Corporate Training\"]"
+        }
+      ]
+    },
+    {
+      "name": "Upgrad",
+      "domain": "Higher Education Platform",
+      "industry": "EdTech",
+      "stage": "series-f",
+      "location": "Mumbai",
+      "foundedYear": 2015,
+      "website": "https://upgrad.com",
+      "description": "Online higher education platform offering degree programs",
+      "founders": [
+        {
+          "name": "Ronnie Screwvala",
+          "role": "Co-founder & Chairman",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/ronniescrewvala",
+          "bio": "Co-founder of upGrad. Previously founded UTV which was acquired by Disney.",
+          "education": "[{\"institution\": \"Sydenham College\", \"degree\": \"B.Com\", \"year\": 1976}]",
+          "experience": "[{\"company\": \"UTV\", \"role\": \"Founder & CEO\", \"duration\": \"1990-2014\"}]",
+          "skills": "[\"Media\", \"Entertainment\", \"Education\", \"Entrepreneurship\", \"Investments\"]"
+        },
+        {
+          "name": "Mayank Kumar",
+          "role": "Co-founder & MD",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/mayankkumar",
+          "bio": "Co-founder and MD of upGrad. Building India's largest working professional education platform.",
+          "education": "[{\"institution\": \"Delhi College of Engineering\", \"degree\": \"B.Tech\", \"year\": 2002}, {\"institution\": \"IIM Lucknow\", \"degree\": \"MBA\", \"year\": 2007}]",
+          "experience": "[{\"company\": \"Parthenon Group\", \"role\": \"Principal\", \"duration\": \"2007-2015\"}]",
+          "skills": "[\"EdTech\", \"Higher Education\", \"Online Learning\", \"Strategy\", \"Consulting\"]"
+        },
+        {
+          "name": "Phalgun Kompalli",
+          "role": "Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/phalgunkompalli",
+          "bio": "Co-founder of upGrad. Focus on technology and product.",
+          "education": "[{\"institution\": \"IIT Madras\", \"degree\": \"B.Tech\", \"year\": 2002}]",
+          "experience": "[{\"company\": \"Myntra\", \"role\": \"CTO\", \"duration\": \"2010-2015\"}]",
+          "skills": "[\"Technology\", \"EdTech Platforms\", \"Product Development\", \"Engineering Leadership\"]"
+        }
+      ]
+    },
+    {
+      "name": "Eruditus",
+      "domain": "Executive Education",
+      "industry": "EdTech",
+      "stage": "series-e",
+      "location": "Mumbai",
+      "foundedYear": 2010,
+      "website": "https://eruditus.com",
+      "description": "Executive education programs in partnership with top universities",
+      "founders": [
+        {
+          "name": "Ashwin Damera",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/ashwindamera",
+          "bio": "Co-founder and CEO of Eruditus. Building executive education at scale.",
+          "education": "[{\"institution\": \"BITS Pilani\", \"degree\": \"B.E.\", \"year\": 1996}, {\"institution\": \"INSEAD\", \"degree\": \"MBA\", \"year\": 2004}]",
+          "experience": "[{\"company\": \"Symphony Technology Group\", \"role\": \"VP Corporate Development\", \"duration\": \"2005-2010\"}]",
+          "skills": "[\"Executive Education\", \"EdTech\", \"University Partnerships\", \"B2B Education\", \"Corporate Learning\"]"
+        },
+        {
+          "name": "Chaitanya Kalipatnapu",
+          "role": "Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/chaitanyakalipatnapu",
+          "bio": "Co-founder of Eruditus. Focus on operations and partnerships.",
+          "education": "[{\"institution\": \"IIM Bangalore\", \"degree\": \"MBA\", \"year\": 2001}]",
+          "experience": "[{\"company\": \"Various Companies\", \"role\": \"Operations Roles\", \"duration\": \"2001-2010\"}]",
+          "skills": "[\"Operations\", \"University Relations\", \"Partnership Development\", \"Education Operations\"]"
+        }
+      ]
+    },
+    {
+      "name": "Vedantu",
+      "domain": "Live Online Tutoring",
+      "industry": "EdTech",
+      "stage": "series-e",
+      "location": "Bangalore",
+      "foundedYear": 2014,
+      "website": "https://vedantu.com",
+      "description": "Live online tutoring platform for K-12 students",
+      "founders": [
+        {
+          "name": "Vamsi Krishna",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/vamsikrishna",
+          "bio": "Co-founder and CEO of Vedantu. Building live online tutoring.",
+          "education": "[{\"institution\": \"IIT Bombay\", \"degree\": \"B.Tech\", \"year\": 2006}]",
+          "experience": "[{\"company\": \"Lakshya\", \"role\": \"Co-founder\", \"duration\": \"2006-2012\"}]",
+          "skills": "[\"EdTech\", \"Online Tutoring\", \"K-12 Education\", \"Live Learning\", \"Product Strategy\"]"
+        },
+        {
+          "name": "Pulkit Jain",
+          "role": "Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/pulkitjain",
+          "bio": "Co-founder of Vedantu. Focus on product and technology.",
+          "education": "[{\"institution\": \"IIT Roorkee\", \"degree\": \"B.Tech\", \"year\": 2007}]",
+          "experience": "[{\"company\": \"Lakshya\", \"role\": \"Co-founder\", \"duration\": \"2006-2012\"}]",
+          "skills": "[\"Product Management\", \"Technology\", \"EdTech Platforms\", \"Live Streaming\"]"
+        },
+        {
+          "name": "Anand Prakash",
+          "role": "Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/anandprakash",
+          "bio": "Co-founder of Vedantu. Focus on academics and content.",
+          "education": "[{\"institution\": \"IIT Roorkee\", \"degree\": \"B.Tech\", \"year\": 2007}]",
+          "experience": "[{\"company\": \"Lakshya\", \"role\": \"Co-founder\", \"duration\": \"2006-2012\"}]",
+          "skills": "[\"Education Content\", \"Curriculum Design\", \"Teaching\", \"Academic Excellence\"]"
+        },
+        {
+          "name": "Saurabh Saxena",
+          "role": "Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/saurabhsaxena",
+          "bio": "Co-founder of Vedantu. Focus on operations and growth.",
+          "education": "[{\"institution\": \"IIT Roorkee\", \"degree\": \"B.Tech\", \"year\": 2007}]",
+          "experience": "[{\"company\": \"Lakshya\", \"role\": \"Co-founder\", \"duration\": \"2006-2012\"}]",
+          "skills": "[\"Operations\", \"Growth Strategy\", \"Education Operations\", \"Business Development\"]"
+        }
+      ]
+    },
+    {
+      "name": "Physics Wallah",
+      "domain": "Test Prep EdTech",
+      "industry": "EdTech",
+      "stage": "series-b",
+      "location": "Noida",
+      "foundedYear": 2020,
+      "website": "https://physicswallah.live",
+      "description": "Affordable test preparation platform for JEE and NEET",
+      "founders": [
+        {
+          "name": "Alakh Pandey",
+          "role": "Founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/alakhpandey",
+          "bio": "Founder and CEO of Physics Wallah. YouTube educator turned entrepreneur.",
+          "education": "[{\"institution\": \"Harcourt Butler Technical University\", \"degree\": \"B.Tech (Dropped out)\", \"year\": 2016}]",
+          "experience": "[{\"company\": \"YouTube\", \"role\": \"Educator\", \"duration\": \"2016-2020\"}]",
+          "skills": "[\"Education\", \"Content Creation\", \"Physics\", \"Test Prep\", \"Social Media\"]"
+        },
+        {
+          "name": "Prateek Maheshwari",
+          "role": "Co-founder",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/prateekmaheshwari",
+          "bio": "Co-founder of Physics Wallah. Focus on business and operations.",
+          "education": "[{\"institution\": \"Delhi University\", \"degree\": \"B.Com\", \"year\": 2012}]",
+          "experience": "[{\"company\": \"Various Companies\", \"role\": \"Business Roles\", \"duration\": \"2012-2020\"}]",
+          "skills": "[\"Business Operations\", \"Education Business\", \"Growth Strategy\", \"Finance\"]"
+        }
+      ]
+    },
+    {
+      "name": "1mg",
+      "domain": "Healthcare E-commerce",
+      "industry": "HealthTech",
+      "stage": "acquired",
+      "location": "Gurugram",
+      "foundedYear": 2015,
+      "website": "https://1mg.com",
+      "description": "India's leading digital health platform, acquired by Tata",
+      "founders": [
+        {
+          "name": "Prashant Tandon",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/prashanttandon",
+          "bio": "Co-founder and CEO of 1mg. Building accessible healthcare.",
+          "education": "[{\"institution\": \"IIT Delhi\", \"degree\": \"B.Tech\", \"year\": 2001}, {\"institution\": \"IIM Ahmedabad\", \"degree\": \"MBA\", \"year\": 2007}]",
+          "experience": "[{\"company\": \"McKinsey & Company\", \"role\": \"Engagement Manager\", \"duration\": \"2007-2012\"}, {\"company\": \"Healthkart\", \"role\": \"CEO\", \"duration\": \"2012-2015\"}]",
+          "skills": "[\"Healthcare\", \"E-commerce\", \"Consulting\", \"Consumer Health\", \"Operations\"]"
+        },
+        {
+          "name": "Gaurav Agarwal",
+          "role": "Co-founder & COO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/gauragarwal",
+          "bio": "Co-founder and COO of 1mg. Leading operations and supply chain.",
+          "education": "[{\"institution\": \"IIT Delhi\", \"degree\": \"B.Tech\", \"year\": 2001}, {\"institution\": \"IIM Ahmedabad\", \"degree\": \"MBA\", \"year\": 2003}]",
+          "experience": "[{\"company\": \"McKinsey & Company\", \"role\": \"Consultant\", \"duration\": \"2003-2012\"}, {\"company\": \"Healthkart\", \"role\": \"COO\", \"duration\": \"2012-2015\"}]",
+          "skills": "[\"Operations\", \"Supply Chain\", \"Healthcare Logistics\", \"Process Optimization\"]"
+        },
+        {
+          "name": "Vikas Chauhan",
+          "role": "Co-founder & CTO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/vikaschauhan",
+          "bio": "Co-founder and CTO of 1mg. Leading technology.",
+          "education": "[{\"institution\": \"IIT Delhi\", \"degree\": \"B.Tech\", \"year\": 2001}]",
+          "experience": "[{\"company\": \"Various Startups\", \"role\": \"Technology Roles\", \"duration\": \"2001-2015\"}]",
+          "skills": "[\"Technology\", \"Healthcare Tech\", \"Platform Development\", \"Engineering Leadership\"]"
+        }
+      ]
+    },
+    {
+      "name": "Healthify",
+      "domain": "Health & Fitness App",
+      "industry": "HealthTech",
+      "stage": "series-c",
+      "location": "Bangalore",
+      "foundedYear": 2012,
+      "website": "https://healthifyme.com",
+      "description": "AI-powered health and fitness app with calorie tracking",
+      "founders": [
+        {
+          "name": "Tushar Vashisht",
+          "role": "Co-founder & CEO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/tusharvashisht",
+          "bio": "Co-founder and CEO of HealthifyMe. Building India's health platform.",
+          "education": "[{\"institution\": \"Delhi University\", \"degree\": \"B.A. Economics\", \"year\": 2003}, {\"institution\": \"Oxford University\", \"degree\": \"MBA\", \"year\": 2007}]",
+          "experience": "[{\"company\": \"Microsoft\", \"role\": \"Business Development\", \"duration\": \"2007-2012\"}]",
+          "skills": "[\"Health Tech\", \"Consumer Health\", \"Fitness Tech\", \"Business Development\", \"Product Strategy\"]"
+        },
+        {
+          "name": "Sachin Shenoy",
+          "role": "Co-founder & CPO",
+          "email": null,
+          "linkedinUrl": "https://www.linkedin.com/in/sachinshenoy",
+          "bio": "Co-founder and CPO of HealthifyMe. Leading product.",
+          "education": "[{\"institution\": \"NIT Surathkal\", \"degree\": \"B.Tech\", \"year\": 2003}]",
+          "experience": "[{\"company\": \"Yahoo\", \"role\": \"Product Manager\", \"duration\": \"2005-2012\"}]",
+          "skills": "[\"Product Management\", \"Health Apps\", \"Consumer Products\", \"Mobile Development\"]"
+        }
+      ]
+    }
+  ]
+}

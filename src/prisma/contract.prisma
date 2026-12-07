@@ -1,0 +1,208 @@
+// use prisma-8
+
+// Prisma schema for Cold Email Tool
+// Database: Neon PostgreSQL
+// 
+// This file defines the database schema contract.
+// Generator configuration - emits TypeScript types for database operations
+// Note: In Prisma 8, the client is generated via `prisma contract emit` command
+//
+// Requirements Reference:
+// - 7.2: Data models: User, Founder, Startup, Education, WorkExperience, Skill, Outreach
+// - 7.3: Proper foreign key relationships
+// - 7.4: Database indexes on frequently queried fields
+// - 7.6: Soft delete for User and Outreach records
+
+// ====================
+// User & Profile Models
+// ====================
+
+/// User model - stores authentication data and profile information
+/// Requirements: 7.2, 7.3
+model User {
+  id           String             @id @onCreate(cuid(2))
+  email        String             @unique
+  passwordHash String
+  name         String?
+  linkedinUrl  String?
+  aboutMe      String?
+  createdAt    DateTime           @default(now()) @onCreate(now())
+  updatedAt    temporal.UpdatedAt
+  deletedAt    DateTime?
+
+  // Relations (one-to-many)
+  education         Education[]
+  experience        WorkExperience[]
+  skills            UserSkill[]
+  outreach          Outreach[]
+  passwordResetTokens PasswordResetToken[]
+
+  // Requirement 7.4: Index on frequently queried field
+  @@index([email])
+}
+
+/// PasswordResetToken model - stores password reset tokens for email verification
+/// Requirements: 6.7
+model PasswordResetToken {
+  id        String   @id @onCreate(cuid(2))
+  userId    String
+  tokenHash String
+  expiresAt DateTime
+  createdAt DateTime @default(now()) @onCreate(now())
+  
+  // Foreign key relation to User
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  // Index for token lookup
+  @@index([tokenHash])
+}
+
+/// Education model - stores user's educational background
+/// Requirements: 7.2, 7.3
+model Education {
+  id          String  @id @onCreate(cuid(2))
+  userId      String
+  institution String
+  degree      String
+  year        Int?
+  
+  // Foreign key relation to User
+  user        User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  // Indexes for query optimization
+  @@index([userId])
+  @@index([institution])
+}
+
+/// WorkExperience model - stores user's work history
+/// Requirements: 7.2, 7.3
+model WorkExperience {
+  id        String  @id @onCreate(cuid(2))
+  userId    String
+  company   String
+  role      String
+  duration  String?
+  industry  String?
+  
+  // Foreign key relation to User
+  user      User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  // Indexes for query optimization
+  @@index([userId])
+  @@index([company])
+}
+
+/// Skill model - master table of unique skills
+/// Requirements: 7.2
+model Skill {
+  id    String      @id @onCreate(cuid(2))
+  name  String      @unique
+  users UserSkill[]
+  
+  // Index for skill name lookups
+  @@index([name])
+}
+
+/// UserSkill model - junction table for many-to-many User-Skill relationship
+/// Requirements: 7.3
+model UserSkill {
+  userId  String
+  skillId String
+  
+  // Foreign key relations
+  user    User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  skill   Skill  @relation(fields: [skillId], references: [id], onDelete: Cascade)
+  
+  // Composite primary key
+  @@id([userId, skillId])
+}
+
+// ====================
+// Startup & Founder Models
+// ====================
+
+/// Startup model - stores information about Indian startups
+/// Requirements: 7.2
+model Startup {
+  id          String    @id @onCreate(cuid(2))
+  name        String
+  domain      String?
+  industry    String
+  stage       String    // seed, series-a, series-b, etc.
+  location    String
+  foundedYear Int?
+  website     String?
+  description String?
+  
+  // Relations (one-to-many)
+  founders    Founder[]
+  
+  // Requirement 7.4: Index on frequently queried fields
+  @@index([industry])
+  @@index([stage])
+  @@index([location])
+}
+
+/// Founder model - stores founder information linked to startups
+/// Requirements: 7.2, 7.3
+model Founder {
+  id          String    @id @onCreate(cuid(2))
+  startupId   String
+  name        String
+  email       String?
+  linkedinUrl String?
+  role        String    @default("Founder")
+  bio         String?
+  education   String?   // JSON array of education
+  experience  String?   // JSON array of experience
+  skills      String?   // JSON array of skills
+  
+  // Foreign key relation to Startup
+  startup     Startup   @relation(fields: [startupId], references: [id], onDelete: Cascade)
+  
+  // Relations (one-to-many)
+  outreach    Outreach[]
+  
+  // Requirement 7.4: Index on frequently queried field
+  @@index([email])
+  @@index([startupId])
+}
+
+// ====================
+// Outreach Models
+// ====================
+
+/// OutreachStatus enum - tracks the state of email outreach
+/// Requirements: 7.2
+enum OutreachStatus {
+  DRAFT
+  SENT
+  REPLIED
+  MEETING_SCHEDULED
+  NOT_INTERESTED
+}
+
+/// Outreach model - tracks all email outreach activities
+/// Requirements: 7.2, 7.3, 7.6
+model Outreach {
+  id          String             @id @onCreate(cuid(2))
+  userId      String
+  founderId   String
+  subject     String
+  body        String
+  status      OutreachStatus     @default(DRAFT)
+  sentAt      DateTime?
+  createdAt   DateTime           @default(now()) @onCreate(now())
+  updatedAt   temporal.UpdatedAt
+  deletedAt   DateTime?          // Requirement 7.6: Soft delete
+  
+  // Foreign key relations
+  user        User               @relation(fields: [userId], references: [id], onDelete: Cascade)
+  founder     Founder            @relation(fields: [founderId], references: [id], onDelete: Cascade)
+  
+  // Requirement 7.4: Indexes on frequently queried fields
+  @@index([userId])
+  @@index([founderId])
+  @@index([status])
+  @@index([sentAt])
+}

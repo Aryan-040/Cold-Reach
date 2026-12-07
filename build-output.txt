@@ -1,0 +1,135 @@
+﻿node.exe 
+:  ΓÜá 
+You are 
+using a no
+n-standard
+ "NODE_ENV
+" value 
+in your en
+vironment.
+ This 
+creates in
+consistenc
+ies in 
+the 
+project 
+and is 
+strongly 
+advised 
+against. 
+Read 
+more: http
+s://nextjs
+.org/docs/
+messages/n
+on-standar
+d-node-env
+At line:1 
+char:1
++ & "C:\nv
+m4w\nodejs
+/node.exe"
+ "C:\nvm4w
+\nodejs/no
+de_modules
+/npm/bin/n
+p ...
++ ~~~~~~~~
+~~~~~~~~~~
+~~~~~~~~~~
+~~~~~~~~~~
+~~~~~~~~~~
+~~~~~~~~~~
+~~~~~~~~~~
+~
+    + Cat 
+   egory  
+  Info    
+          
+    :     
+NotS    
+pecif    
+ied:     
+( ΓÜá     
+You     
+are u    
+s...a    
+ndard    
+-node    
+-env:    
+Strin    
+g) []    
+, Rem    
+oteEx    
+cepti    
+on
+    + Ful 
+   lyQua  
+  lifie   
+ dErro    
+rId :     
+Nati    
+veCom    
+mandE    
+rror
+ 
+  Γû▓ Next.js 14.2.35
+  - Environments: .env
+
+   Creating an optimized production build ...
+ Γ£ô Compiled successfully
+   Linting and checking validity of types ...
+
+Failed to 
+compile.
+
+./src/comp
+onents/das
+hboard/Out
+reachDetai
+l.tsx
+303:30  
+Error: 
+React 
+Hook "useC
+allback" 
+is called 
+conditiona
+lly. 
+React 
+Hooks 
+must be 
+called in 
+the exact 
+same 
+order in 
+every 
+component 
+render. 
+Did you ac
+cidentally
+ call a 
+React 
+Hook 
+after an 
+early 
+return?  r
+eact-hooks
+/rules-of-
+hooks
+
+info  - 
+Need to 
+disable 
+some 
+ESLint 
+rules? 
+Learn 
+more 
+here: http
+s://nextjs
+.org/docs/
+basic-feat
+ures/eslin
+t#disablin
+g-rules

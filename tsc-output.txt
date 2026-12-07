@@ -1,0 +1,2 @@
+﻿prisma/seed.ts(83,49): error TS2339: Property 'insert' does not exist on type 'Collection<Contract, "Startup", DefaultModelRow<Contract, "Startup", "public">, WithNsId<DefaultCollectionTypeState, "public">>'.
+prisma/seed.ts(116,33): error TS2339: Property 'insert' does not exist on type 'Collection<Contract, "Founder", DefaultModelRow<Contract, "Founder", "public">, WithNsId<DefaultCollectionTypeState, "public">>'.

@@ -1,0 +1,98 @@
+﻿
+> cold-email-tool@0.1.0 lint
+> next lint
+
+node.exe 
+: 
+At line:1 
+char:1
++ & "C:\nv
+m4w\nodejs
+/node.exe"
+ "C:\nvm4w
+\nodejs/no
+de_modules
+/npm/bin/n
+p ...
++ ~~~~~~~~
+~~~~~~~~~~
+~~~~~~~~~~
+~~~~~~~~~~
+~~~~~~~~~~
+~~~~~~~~~~
+~~~~~~~~~~
+~
+    + Cat 
+   egory  
+  Info    
+          
+    :     
+NotS    
+pecif    
+ied:     
+(:Str    
+ing)     
+[], R    
+emote    
+Excep    
+tion
+    + Ful 
+   lyQua  
+  lifie   
+ dErro    
+rId :     
+Nati    
+veCom    
+mandE    
+rror
+ 
+./src/comp
+onents/das
+hboard/Out
+reachDetai
+l.tsx
+303:30  
+Error: 
+React 
+Hook "useC
+allback" 
+is called 
+conditiona
+lly. 
+React 
+Hooks 
+must be 
+called in 
+the exact 
+same 
+order in 
+every 
+component 
+render. 
+Did you ac
+cidentally
+ call a 
+React 
+Hook 
+after an 
+early 
+return?  r
+eact-hooks
+/rules-of-
+hooks
+
+info  - 
+Need to 
+disable 
+some 
+ESLint 
+rules? 
+Learn 
+more 
+here: http
+s://nextjs
+.org/docs/
+basic-feat
+ures/eslin
+t#disablin
+g-rules
