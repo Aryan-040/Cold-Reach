@@ -1,17 +1,17 @@
 # Cold Email Tool for Indian Startup Founders
 
-A cold-emailing tool designed to help users connect with Indian startup founders using AI-generated personalized emails. Built for the Proofr Tech Internship Assignment.
+A cold-emailing tool designed to help users connect with Indian startup founders using AI-generated personalized emails.
 
 ## Features
 
-- 🎯 **Smart Founder Matching** — Algorithm matches founders based on shared education, work experience, skills, and location with weighted scoring
-- 🤖 **AI-Powered Email Generation** — Personalized cold emails generated using Groq LLM (Llama 3) with commonality-based content
-- 📄 **CV Parsing** — Upload PDF or DOCX resumes to auto-fill your profile with education, experience, and skills
-- 📊 **Outreach Dashboard** — Track sent emails, drafts, and response status in one place
-- 📧 **Test Mode** — Safe email sending that redirects all emails to yourself during development
-- 🔐 **Secure Authentication** — NextAuth.js with JWT sessions, bcrypt password hashing, and protected routes
-- 📈 **50+ Indian Startups** — Pre-loaded database of Indian startups with founder information
-- 📥 **CSV Export** — Export outreach history for external tracking and analysis
+- **Smart Founder Matching** — Algorithm matches founders based on shared education, work experience, skills, and location with weighted scoring
+- **AI-Powered Email Generation** — Personalized cold emails generated using Groq LLM (Llama 3) with commonality-based content
+- **CV Parsing** — Upload PDF or DOCX resumes to auto-fill your profile with education, experience, and skills
+- **Outreach Dashboard** — Track sent emails, drafts, and response status in one place
+- **Test Mode** — Safe email sending that redirects all emails to yourself during development
+- **Secure Authentication** — NextAuth.js with JWT sessions, bcrypt password hashing, and protected routes
+- **50+ Indian Startups** — Pre-loaded database of Indian startups with founder information
+- **CSV Export** — Export outreach history for external tracking and analysis
 
 ## Tech Stack
 
@@ -440,8 +440,8 @@ The system matches users with founders based on weighted commonalities:
 
 ## License
 
-MIT License — see [LICENSE](../LICENSE.txt) for details.
+MIT License - see [LICENSE](../LICENSE.txt) for details.
 
 ---
 
-Built with ❤️ for the Proofr Tech Internship Assignment
+Built for the Proofr Tech Internship Assignment

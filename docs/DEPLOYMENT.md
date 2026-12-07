@@ -222,7 +222,7 @@ npx prisma db update
 For non-production or if data can be lost:
 
 ```bash
-# Reset database completely (⚠️ DESTRUCTIVE)
+# Reset database completely (WARNING: DESTRUCTIVE)
 npx prisma db init --force
 
 # Re-seed data
@@ -310,7 +310,7 @@ npx prisma db verify
 # If minor drift, force update
 npx prisma db update --force
 
-# If major issues, consider fresh init (⚠️ data loss)
+# If major issues, consider fresh init (WARNING: data loss)
 npx prisma db init --force
 ```
 
@@ -454,7 +454,7 @@ The `package.json` includes a `postinstall` script that runs `prisma contract em
 **Solution**:
 1. Use direct (non-pooled) connection for migrations
 2. Run `npx prisma db verify` to check state
-3. Reset if needed: `npx prisma db init --force` (⚠️ destructive)
+3. Reset if needed: `npx prisma db init --force` (WARNING: destructive)
 
 ### Seed Script Errors
 

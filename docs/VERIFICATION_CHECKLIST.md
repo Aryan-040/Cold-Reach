@@ -212,10 +212,10 @@ This checklist ensures all requirements are met before and after deployment of t
 - Failed: ___
 
 ### Property-Based Tests (fast-check)
-- Matching algorithm bounds: ✓/✗
-- Matching algorithm determinism: ✓/✗
-- Commonality-score consistency: ✓/✗
-- Empty profile zero score: ✓/✗
+- Matching algorithm bounds: Pass/Fail
+- Matching algorithm determinism: Pass/Fail
+- Commonality-score consistency: Pass/Fail
+- Empty profile zero score: Pass/Fail
 
 ## Known Issues and Warnings
 
